@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quản lý sách - LibAdmin</title>
+    <link rel="stylesheet" href="../user-profile/css/style.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">
+            <img src="../user-profile/img/hc-vin-nong-nghip-vit-nam.jpg" alt="Học viện Nông nghiệp Việt Nam" width="48" height="48" />
+          </span>
+          <div>
+            <p class="brand-name">LibAdmin</p>
+            <p class="brand-subtitle">Quản trị viên</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <p class="nav-label">Điều hướng</p>
+          <a href="index.html" class="nav-link">Tổng quan</a>
+          <a href="books.html" class="nav-link is-active">Quản lý sách</a>
+          <a href="readers.html" class="nav-link">Quản lý độc giả</a>
+          <a href="borrow.html" class="nav-link">Mượn & trả</a>
+          <a href="accounts.html" class="nav-link">Tài khoản & phân quyền</a>
+          <a href="reports.html" class="nav-link">Báo cáo thống kê</a>
+        </nav>
+        <div class="sidebar-footer">
+          <p>Phiên đăng nhập: <strong data-role-badge>Khách</strong></p>
+          <button class="btn btn-outline" type="button" data-logout>Đăng xuất</button>
+        </div>
+      </aside>
+
+      <main class="dashboard">
+        <header class="page-header">
+          <div>
+            <p class="eyebrow">Quản lý sách</p>
+            <h1>Điều phối toàn bộ vòng đời sách</h1>
+            <p class="lede">
+              Giữ danh mục sách chính xác, đồng bộ tồn kho và đảm bảo mọi đầu sách được phân loại, mô tả rõ ràng trước khi đưa đến độc giả.
+            </p>
+          </div>
+          <div class="header-actions">
+            <button class="btn btn-primary">➕ Thêm sách nhanh</button>
+            <button class="btn btn-secondary">📤 Xuất danh mục</button>
+          </div>
+        </header>
+
+        <section class="stats-grid">
+          <article class="stat-card">
+            <p class="stat-label">Tổng số sách</p>
+            <p class="stat-value">8.240</p>
+            <p class="stat-meta">+120 bản trong 30 ngày</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Tựa sách mới</p>
+            <p class="stat-value">34</p>
+            <p class="stat-meta">Đang chờ biên mục</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Sách sắp hết</p>
+            <p class="stat-value">28</p>
+            <p class="stat-meta">Cần bổ sung &lt; 3 bản</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Thể loại đang quản lý</p>
+            <p class="stat-value">52</p>
+            <p class="stat-meta">3 thể loại mới hôm nay</p>
+          </article>
+        </section>
+
+        <section class="panel" id="catalog">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Danh mục sách</p>
+              <h2>Thêm, chỉnh sửa và tìm kiếm</h2>
+            </div>
+            <div class="panel-actions">
+              <button class="btn btn-outline">Mẫu CSV</button>
+              <button class="btn btn-primary">Nhập hàng loạt</button>
+            </div>
+          </div>
+
+          <div class="panel-grid">
+            <article class="card span-2" id="create-book">
+              <h3>➕ Thêm sách mới</h3>
+              <form class="form-grid" id="book-form" data-book-form novalidate>
+                <label>
+                  Tên sách
+                  <input type="text" name="title" placeholder="Ví dụ: Nhà giả kim" required />
+                </label>
+                <label>
+                  Mã sách
+                  <input type="text" name="bookID" placeholder="BOOK-2024-001" required />
+                </label>
+                <label>
+                  Tác giả
+                  <input type="text" name="author" placeholder="Paulo Coelho" required />
+                </label>
+                <label>
+                  Thể loại
+                  <input type="text" name="category" placeholder="Tiểu thuyết" />
+                </label>
+                <label>
+                  Nhà xuất bản
+                  <input type="text" name="publisher" placeholder="NXB Trẻ" />
+                </label>
+                <label>
+                  Năm xuất bản
+                  <input type="number" name="year" placeholder="2023" min="1800" max="2100" />
+                </label>
+                <label>
+                  Số lượng nhập
+                  <input type="number" name="quantity" placeholder="20" min="0" />
+                </label>
+                <label class="span-2">
+                  Mô tả
+                  <textarea rows="3" name="description" placeholder="Tóm tắt nội dung, tình trạng..."></textarea>
+                </label>
+                <label>
+                  Đường dẫn ảnh bìa
+                  <input type="url" name="coverUrl" placeholder="/img/covers/nha-gia-kim.jpg" />
+                </label>
+                <label>
+                  Tải ảnh bìa
+                  <input type="file" name="coverFile" />
+                </label>
+                <div class="form-actions span-2">
+                  <button type="reset" class="btn btn-outline">Hủy</button>
+                  <button type="submit" class="btn btn-primary">Lưu sách</button>
+                </div>
+                <p class="form-feedback" data-book-feedback hidden></p>
+              </form>
+            </article>
+
+            <article class="card" id="filters">
+              <h3>🔍 Tìm kiếm / lọc sách</h3>
+              <div class="filter-stack">
+                <input type="search" placeholder="Nhập tên hoặc mã sách" id="book-search" data-book-filter="search" />
+                <div class="filter-row">
+                  <select id="book-filter-category" data-book-filter="category">
+                    <option value="">Thể loại (tất cả)</option>
+                    <option value="Tiểu thuyết">Tiểu thuyết</option>
+                    <option value="Giáo trình">Giáo trình</option>
+                    <option value="Truyện thiếu nhi">Truyện thiếu nhi</option>
+                  </select>
+                  <select data-book-filter="status">
+                    <option value="">Tình trạng (tất cả)</option>
+                    <option value="available">Còn</option>
+                    <option value="borrowed">Đang mượn</option>
+                  </select>
+                </div>
+                <div class="filter-row">
+                  <input type="number" placeholder="Từ năm" min="1900" data-book-filter="yearFrom" />
+                  <input type="number" placeholder="Đến năm" min="1900" data-book-filter="yearTo" />
+                </div>
+                <button class="btn btn-secondary" type="button" data-apply-filter>Áp dụng bộ lọc</button>
+              </div>
+            </article>
+
+            <article class="card" id="inventory">
+              <h3>📦 Quản lý số lượng</h3>
+              <ul class="stats-list">
+                <li><span>Số bản hiện có</span><strong>7.698</strong></li>
+                <li><span>Số bản đang cho mượn</span><strong>542</strong></li>
+                <li><span>Sách cần bổ sung</span><strong>28 tựa sách</strong></li>
+                <li><span>Ngưỡng cảnh báo tồn</span><strong>&lt; 3 bản</strong></li>
+              </ul>
+              <button class="btn btn-outline">Thiết lập cảnh báo</button>
+            </article>
+
+            <article class="card" id="categories">
+              <h3>🏷️ Quản lý thể loại</h3>
+              <ul class="category-list">
+                <li>
+                  <div>
+                    <p>Văn học nước ngoài</p>
+                    <small>126 tựa - cập nhật 18/05</small>
+                  </div>
+                  <div class="category-actions">
+                    <button class="text-btn">Sửa</button>
+                    <button class="text-btn text-danger">Xóa</button>
+                  </div>
+                </li>
+                <li>
+                  <div>
+                    <p>Kỹ năng sống</p>
+                    <small>82 tựa - cập nhật 10/05</small>
+                  </div>
+                  <div class="category-actions">
+                    <button class="text-btn">Sửa</button>
+                    <button class="text-btn text-danger">Xóa</button>
+                  </div>
+                </li>
+                <li>
+                  <div>
+                    <p>STEM & Robotics</p>
+                    <small>34 tựa - cập nhật 02/05</small>
+                  </div>
+                  <div class="category-actions">
+                    <button class="text-btn">Sửa</button>
+                    <button class="text-btn text-danger">Xóa</button>
+                  </div>
+                </li>
+              </ul>
+              <form class="category-form">
+                <input type="text" placeholder="Tên thể loại mới" />
+                <div class="form-actions">
+                  <button type="button" class="btn btn-outline">Hủy</button>
+                  <button type="submit" class="btn btn-primary">Lưu</button>
+                </div>
+              </form>
+            </article>
+          </div>
+
+          <article class="card table-card span-2" id="list">
+            <header class="table-header">
+              <div>
+                <h3>📚 Danh sách sách</h3>
+                <p>Quản lý, chỉnh sửa hoặc xóa ngay tại bảng.</p>
+              </div>
+              <div class="table-actions">
+                <button class="btn btn-outline">✏️ Sửa hàng loạt</button>
+                <button class="btn btn-secondary">❌ Xóa đã chọn</button>
+              </div>
+            </header>
+            <p class="panel-feedback" data-book-table-feedback hidden></p>
+            <div class="table-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th><input type="checkbox" /></th>
+                    <th>Tên sách</th>
+                    <th>Mã sách</th>
+                    <th>Tác giả</th>
+                    <th>Thể loại</th>
+                    <th>Năm XB</th>
+                    <th>Tình trạng</th>
+                    <th>Hành động</th>
+                  </tr>
+                </thead>
+                <tbody id="book-table-body"></tbody>
+              </table>
+            </div>
+            <div class="table-pagination" id="book-pagination"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="js/books.js"></script>
+  </body>
+</html>

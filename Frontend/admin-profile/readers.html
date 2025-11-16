@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quản lý độc giả - LibAdmin</title>
+    <link rel="stylesheet" href="../user-profile/css/style.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">
+            <img src="../user-profile/img/hc-vin-nong-nghip-vit-nam.jpg" alt="Học viện Nông nghiệp Việt Nam" width="48" height="48" />
+          </span>
+          <div>
+            <p class="brand-name">LibAdmin</p>
+            <p class="brand-subtitle">Quản trị viên</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <p class="nav-label">Điều hướng</p>
+          <a href="index.html" class="nav-link">Tổng quan</a>
+          <a href="books.html" class="nav-link">Quản lý sách</a>
+          <a href="readers.html" class="nav-link is-active">Quản lý độc giả</a>
+          <a href="borrow.html" class="nav-link">Mượn & trả</a>
+          <a href="accounts.html" class="nav-link">Tài khoản & phân quyền</a>
+          <a href="reports.html" class="nav-link">Báo cáo thống kê</a>
+        </nav>
+        <div class="sidebar-footer">
+          <p>Phiên đăng nhập: <strong data-role-badge>Khách</strong></p>
+          <button class="btn btn-outline" type="button" data-logout>Đăng xuất</button>
+        </div>
+      </aside>
+
+      <main class="dashboard">
+        <header class="page-header">
+          <div>
+            <p class="eyebrow">Quản lý độc giả</p>
+            <h1>Theo dõi toàn bộ hồ sơ học sinh</h1>
+            <p class="lede">
+              Ghi nhận thông tin độc giả, lịch sử mượn trả và nhanh chóng phát hiện tài khoản vượt hạn mức hoặc cần khóa tạm thời.
+            </p>
+          </div>
+          <div class="header-actions">
+            <button class="btn btn-primary">➕ Thêm độc giả</button>
+            <button class="btn btn-secondary">📤 Xuất danh sách</button>
+          </div>
+        </header>
+
+        <section class="stats-grid">
+          <article class="stat-card">
+            <p class="stat-label">Độc giả hoạt động</p>
+            <p class="stat-value">1.265</p>
+            <p class="stat-meta">+32 tài khoản mới</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Đang bị khóa</p>
+            <p class="stat-value">5</p>
+            <p class="stat-meta">Chờ xác minh</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Vượt hạn mức</p>
+            <p class="stat-value">12</p>
+            <p class="stat-meta">Cần nhắc trả</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Tài khoản mới (7d)</p>
+            <p class="stat-value">48</p>
+            <p class="stat-meta">Học sinh khối 10 chiếm 60%</p>
+          </article>
+        </section>
+
+        <section class="panel" id="readers-form">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Hồ sơ độc giả</p>
+              <h2>Thêm mới và chỉnh sửa thông tin</h2>
+            </div>
+          </div>
+          <div class="panel-grid">
+            <article class="card" id="reader-create">
+              <h3>Thông tin độc giả</h3>
+              <form class="form-grid" id="reader-form" data-reader-form novalidate>
+                <label>
+                  Họ và tên
+                  <input type="text" name="name" placeholder="Nguyễn Minh Anh" required />
+                </label>
+                <label>
+                  Mã độc giả
+                  <input type="text" name="rollNumber" placeholder="R-2024-0021" required />
+                </label>
+                <label>
+                  Lớp / Bộ phận
+                  <input type="text" name="class" placeholder="12A3" required />
+                </label>
+                <label>
+                  Tuổi
+                  <input type="number" name="age" min="5" max="120" placeholder="16" required />
+                </label>
+                <div class="form-actions span-2">
+                  <button class="btn btn-outline" type="reset">Hủy</button>
+                  <button class="btn btn-primary" type="submit">Lưu độc giả</button>
+                </div>
+                <p class="form-feedback" data-reader-feedback hidden></p>
+              </form>
+            </article>
+            <article class="card" id="filters">
+              <h3>🔍 Tìm kiếm / lọc độc giả</h3>
+              <div class="filter-stack">
+                <input type="search" placeholder="Nhập tên hoặc mã độc giả" data-reader-filter="search" />
+                <div class="filter-row">
+                  <select data-reader-filter="class">
+                    <option value="">Lớp học (tất cả)</option>
+                  </select>
+                  <div class="filter-row">
+                    <input type="number" placeholder="Tuổi từ" min="5" data-reader-filter="ageFrom" />
+                    <input type="number" placeholder="Đến tuổi" min="5" data-reader-filter="ageTo" />
+                  </div>
+                </div>
+                <button class="btn btn-secondary" type="button" data-reader-apply-filter>Áp dụng bộ lọc</button>
+              </div>
+            </article>
+            <article class="card">
+              <h3>Danh sách nhanh</h3>
+              <ul class="stats-list">
+                <li><span>Tổng độc giả</span><strong>1.265</strong></li>
+                <li><span>Tài khoản mới tuần này</span><strong>48</strong></li>
+                <li><span>Đang bị khóa</span><strong>5</strong></li>
+                <li><span>Vượt hạn mức mượn</span><strong>12</strong></li>
+              </ul>
+              <button class="btn btn-outline">Xuất danh sách</button>
+            </article>
+          </div>
+
+          <article class="card table-card span-2" id="records">
+            <header class="table-header">
+              <h3>📄 Hồ sơ độc giả</h3>
+              <div class="table-actions">
+                <button class="btn btn-outline">✏️ Chỉnh sửa</button>
+                <button class="btn btn-secondary">❌ Xóa</button>
+              </div>
+            </header>
+              <p class="panel-feedback" data-reader-table-feedback hidden></p>
+            <div class="table-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                      <th>Họ tên</th>
+                      <th>Mã độc giả</th>
+                      <th>Lớp</th>
+                      <th>Tuổi</th>
+                    <th>Hành động</th>
+                  </tr>
+                </thead>
+                  <tbody id="reader-table-body"></tbody>
+              </table>
+            </div>
+              <div class="table-pagination" id="reader-pagination"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="js/readers.js"></script>
+  </body>
+</html>

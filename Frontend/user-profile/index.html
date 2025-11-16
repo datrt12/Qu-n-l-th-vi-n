@@ -1,0 +1,1264 @@
+<!DOCTYPE html>
+<html data-wf-domain="library-management-system-56d39f.webflow.io" data-wf-page="6919278db6ca75d20e70943c"
+  data-wf-site="6919278bb6ca75d20e70942c" data-wf-status="1">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Quản lí thư viện trường THCS</title>
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <meta content="Webflow" name="generator" />
+  <link href="./css/style.css" rel="stylesheet" type="text/css" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous" />
+  <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js" type="text/javascript"></script>
+  <script type="text/javascript">
+    WebFont.load({
+      google: { families: ["Zilla Slab:regular", "Hepta Slab:regular"] },
+    });
+  </script>
+  <script type="text/javascript">
+    !(function (o, c) {
+      var n = c.documentElement,
+        t = " w-mod-";
+      (n.className += t + "js"),
+        ("ontouchstart" in o ||
+          (o.DocumentTouch && c instanceof DocumentTouch)) &&
+        (n.className += t + "touch");
+    })(window, document);
+  </script>
+  <link href="https://i.imgflip.com/7p2ecu.jpg" rel="shortcut icon" type="image/x-icon" />
+  <link href="https://i.imgflip.com/7p2ecu.jpg" rel="apple-touch-icon" />
+</head>
+
+<body>
+  <div class="nav is-inverse">
+    <div data-duration="400" data-animation="default" data-easing2="ease" data-easing="ease" data-collapse="medium"
+      role="banner" data-no-scroll="1" class="nav_container w-nav">
+      <div class="nav_left">
+        <a href="index.html" class="nav_logo w-inline-block">
+          <div class="nav_logo-icon">
+            <img src="img/hc-vin-nong-nghip-vit-nam.jpg" alt="Học viện Nông nghiệp Việt Nam" width="56" height="56" style="object-fit: cover; border-radius: 12px;" />
+          </div>
+          <div data-brand-name="true" class="paragraph_large margin-bottom_none">
+            Thư viện Nông nghiệp
+          </div>
+        </a>
+        <nav role="navigation" class="nav_menu w-nav-menu">
+          <ul role="list" class="nav_menu-list w-list-unstyled">
+            <li class="nav_menu-list-item">
+              <div data-delay="0" data-hover="false" class="nav_dropdown-menu w-dropdown">
+                <div class="nav_link on-inverse w-dropdown-toggle">
+                  <a href="services.html" class="nav_link-label">Dịch vụ</a>
+                </div>
+                <nav class="mega-nav_dropdown-list w-dropdown-list">
+                  <div class="mega-nav_dropdown-list-wrapper">
+                    <ul role="list" class="grid_3-col tablet-1-col gap-medium margin-bottom_none w-list-unstyled">
+                      <li id="w-node-_7433720f-7db7-ce79-1492-2e74223a9c1a-4d562d54"
+                        class="w-node-_924cdebc-ea0e-6641-dac0-43c13aa187ee-3aa187d7">
+                        <div class="w-layout-grid grid_3-col tablet-1-col gap-small">
+                          <div>
+                            <div class="eyebrow">Quản lý sách</div>
+                            <ul role="list" class="mega-nav_list w-list-unstyled">
+                              <li class="margin-bottom_none">
+                                <a href="register.html" class="mega-nav_link-item w-inline-block">
+                                  <div class="icon is-medium on-inverse">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"
+                                      viewBox="0 0 32 32" fill="currentColor">
+                                      <path
+                                        d="m25.7 9.3l-7-7A.9.9 0 0 0 18 2H8a2.006 2.006 0 0 0-2 2v24a2.006 2.006 0 0 0 2 2h16a2.006 2.006 0 0 0 2-2V10a.9.9 0 0 0-.3-.7M18 4.4l5.6 5.6H18ZM24 28H8V4h8v6a2.006 2.006 0 0 0 2 2h6Z"
+                                        stroke-linejoin="round"></path>
+                                    </svg>
+                                  </div>
+                                  <div id="w-node-_7433720f-7db7-ce79-1492-2e74223a9c25-4d562d54"
+                                    class="w-node-_924cdebc-ea0e-6641-dac0-43c13aa187ff-3aa187d7">
+                                    <div><strong>Tìm sách</strong></div>
+                                    <div class="paragraph_small text-color_secondary">
+                                      Tìm kiếm sách dễ dàng.
+                                    </div>
+                                  </div>
+                                </a>
+                              </li>
+                              <li class="margin-bottom_none">
+                                <a href="login.html" class="mega-nav_link-item w-inline-block">
+                                  <div class="icon is-medium on-inverse">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"
+                                      viewBox="0 0 32 32" fill="currentColor">
+                                      <path
+                                        d="m25.7 9.3l-7-7A.9.9 0 0 0 18 2H8a2.006 2.006 0 0 0-2 2v24a2.006 2.006 0 0 0 2 2h16a2.006 2.006 0 0 0 2-2V10a.9.9 0 0 0-.3-.7M18 4.4l5.6 5.6H18ZM24 28H8V4h8v6a2.006 2.006 0 0 0 2 2h6Z"
+                                        stroke-linejoin="round"></path>
+                                    </svg>
+                                  </div>
+                                  <div id="w-node-_7433720f-7db7-ce79-1492-2e74223a9c30-4d562d54"
+                                    class="w-node-_924cdebc-ea0e-6641-dac0-43c13aa18818-3aa187d7">
+                                    <div><strong>Tình trạng</strong></div>
+                                    <div class="paragraph_small text-color_secondary">
+                                      Xem số lượng, trạng thái sách.
+                                    </div>
+                                  </div>
+                                </a>
+                              </li>
+                              <li class="margin-bottom_none">
+                                <a href="services.html" class="mega-nav_link-item w-inline-block">
+                                  <div class="icon is-medium on-inverse">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"
+                                      viewBox="0 0 32 32" fill="currentColor">
+                                      <path
+                                        d="m25.7 9.3l-7-7A.9.9 0 0 0 18 2H8a2.006 2.006 0 0 0-2 2v24a2.006 2.006 0 0 0 2 2h16a2.006 2.006 0 0 0 2-2V10a.9.9 0 0 0-.3-.7M18 4.4l5.6 5.6H18ZM24 28H8V4h8v6a2.006 2.006 0 0 0 2 2h6Z"
+                                        stroke-linejoin="round"></path>
+                                    </svg>
+                                  </div>
+                                  <div id="w-node-_7433720f-7db7-ce79-1492-2e74223a9c3b-4d562d54"
+                                    class="w-node-_924cdebc-ea0e-6641-dac0-43c13aa18832-3aa187d7">
+                                    <div><strong>Yêu thích</strong></div>
+                                    <div class="paragraph_small text-color_secondary">
+                                      Đánh dấu sách yêu thích.
+                                    </div>
+                                  </div>
+                                </a>
+                              </li>
+                            </ul>
+                          </div>
+                          <div>
+                            <div class="eyebrow">Tài khoản</div>
+                            <ul role="list" class="mega-nav_list w-list-unstyled">
+                              <li class="margin-bottom_none">
+                                <a href="register.html" class="mega-nav_link-item w-inline-block">
+                                  <div class="icon is-medium on-inverse">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"
+                                      viewBox="0 0 32 32" fill="currentColor">
+                                      <path
+                                        d="m25.7 9.3l-7-7A.9.9 0 0 0 18 2H8a2.006 2.006 0 0 0-2 2v24a2.006 2.006 0 0 0 2 2h16a2.006 2.006 0 0 0 2-2V10a.9.9 0 0 0-.3-.7M18 4.4l5.6 5.6H18ZM24 28H8V4h8v6a2.006 2.006 0 0 0 2 2h6Z"
+                                        stroke-linejoin="round"></path>
+                                    </svg>
+                                  </div>
+                                  <div id="w-node-_7433720f-7db7-ce79-1492-2e74223a9c4a-4d562d54"
+                                    class="w-node-_924cdebc-ea0e-6641-dac0-43c13aa18853-3aa187d7">
+                                    <div><strong>Đăng ký</strong></div>
+                                    <div class="paragraph_small text-color_secondary">
+                                      Tạo tài khoản mới.
+                                    </div>
+                                  </div>
+                                </a>
+                              </li>
+                              <li class="margin-bottom_none">
+                                <a href="login.html" class="mega-nav_link-item w-inline-block">
+                                  <div class="icon is-medium on-inverse">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"
+                                      viewBox="0 0 32 32" fill="currentColor">
+                                      <path
+                                        d="m25.7 9.3l-7-7A.9.9 0 0 0 18 2H8a2.006 2.006 0 0 0-2 2v24a2.006 2.006 0 0 0 2 2h16a2.006 2.006 0 0 0 2-2V10a.9.9 0 0 0-.3-.7M18 4.4l5.6 5.6H18ZM24 28H8V4h8v6a2.006 2.006 0 0 0 2 2h6Z"
+                                        stroke-linejoin="round"></path>
+                                    </svg>
+                                  </div>
+                                  <div id="w-node-_7433720f-7db7-ce79-1492-2e74223a9c55-4d562d54"
+                                    class="w-node-_924cdebc-ea0e-6641-dac0-43c13aa18869-3aa187d7">
+                                    <div><strong>Đăng nhập</strong></div>
+                                    <div class="paragraph_small text-color_secondary">
+                                      Vào tài khoản của bạn.
+                                    </div>
+                                  </div>
+                                </a>
+                              </li>
+                              <li class="margin-bottom_none">
+                                <a href="support.html" class="mega-nav_link-item w-inline-block">
+                                  <div class="icon is-medium on-inverse">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"
+                                      viewBox="0 0 32 32" fill="currentColor">
+                                      <path
+                                        d="m25.7 9.3l-7-7A.9.9 0 0 0 18 2H8a2.006 2.006 0 0 0-2 2v24a2.006 2.006 0 0 0 2 2h16a2.006 2.006 0 0 0 2-2V10a.9.9 0 0 0-.3-.7M18 4.4l5.6 5.6H18ZM24 28H8V4h8v6a2.006 2.006 0 0 0 2 2h6Z"
+                                        stroke-linejoin="round"></path>
+                                    </svg>
+                                  </div>
+                                  <div id="w-node-_7433720f-7db7-ce79-1492-2e74223a9c60-4d562d54"
+                                    class="w-node-_924cdebc-ea0e-6641-dac0-43c13aa18882-3aa187d7">
+                                    <div><strong>Quên mật khẩu</strong></div>
+                                    <div class="paragraph_small text-color_secondary">
+                                      Lấy lại mật khẩu nhanh.
+                                    </div>
+                                  </div>
+                                </a>
+                              </li>
+                            </ul>
+                          </div>
+                          <div>
+                            <div class="eyebrow">Thông tin</div>
+                            <ul role="list" class="mega-nav_list w-list-unstyled">
+                              <li class="margin-bottom_none">
+                                <a href="services.html" class="mega-nav_link-item w-inline-block">
+                                  <div class="icon is-medium on-inverse">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"
+                                      viewBox="0 0 32 32" fill="currentColor">
+                                      <path
+                                        d="m25.7 9.3l-7-7A.9.9 0 0 0 18 2H8a2.006 2.006 0 0 0-2 2v24a2.006 2.006 0 0 0 2 2h16a2.006 2.006 0 0 0 2-2V10a.9.9 0 0 0-.3-.7M18 4.4l5.6 5.6H18ZM24 28H8V4h8v6a2.006 2.006 0 0 0 2 2h6Z"
+                                        stroke-linejoin="round"></path>
+                                    </svg>
+                                  </div>
+                                  <div id="w-node-_7433720f-7db7-ce79-1492-2e74223a9c6f-4d562d54"
+                                    class="w-node-_924cdebc-ea0e-6641-dac0-43c13aa188a1-3aa187d7">
+                                    <div><strong>Giới thiệu</strong></div>
+                                    <div class="paragraph_small text-color_secondary">
+                                      Về thư viện của chúng tôi.
+                                    </div>
+                                  </div>
+                                </a>
+                              </li>
+                              <li class="margin-bottom_none">
+                                <a href="support.html" class="mega-nav_link-item w-inline-block">
+                                  <div class="icon is-medium on-inverse">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"
+                                      viewBox="0 0 32 32" fill="currentColor">
+                                      <path
+                                        d="m25.7 9.3l-7-7A.9.9 0 0 0 18 2H8a2.006 2.006 0 0 0-2 2v24a2.006 2.006 0 0 0 2 2h16a2.006 2.006 0 0 0 2-2V10a.9.9 0 0 0-.3-.7M18 4.4l5.6 5.6H18ZM24 28H8V4h8v6a2.006 2.006 0 0 0 2 2h6Z"
+                                        stroke-linejoin="round"></path>
+                                    </svg>
+                                  </div>
+                                  <div id="w-node-_7433720f-7db7-ce79-1492-2e74223a9c7a-4d562d54"
+                                    class="w-node-_924cdebc-ea0e-6641-dac0-43c13aa188bc-3aa187d7">
+                                    <div><strong>Hỗ trợ</strong></div>
+                                    <div class="paragraph_small text-color_secondary">
+                                      Liên hệ khi cần giúp.
+                                    </div>
+                                  </div>
+                                </a>
+                              </li>
+                              <li class="margin-bottom_none">
+                                <a href="support.html#faq" class="mega-nav_link-item w-inline-block">
+                                  <div class="icon is-medium on-inverse">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"
+                                      viewBox="0 0 32 32" fill="currentColor">
+                                      <path
+                                        d="m25.7 9.3l-7-7A.9.9 0 0 0 18 2H8a2.006 2.006 0 0 0-2 2v24a2.006 2.006 0 0 0 2 2h16a2.006 2.006 0 0 0 2-2V10a.9.9 0 0 0-.3-.7M18 4.4l5.6 5.6H18ZM24 28H8V4h8v6a2.006 2.006 0 0 0 2 2h6Z"
+                                        stroke-linejoin="round"></path>
+                                    </svg>
+                                  </div>
+                                  <div id="w-node-_7433720f-7db7-ce79-1492-2e74223a9c85-4d562d54"
+                                    class="w-node-_924cdebc-ea0e-6641-dac0-43c13aa188d2-3aa187d7">
+                                    <div>
+                                      <strong>Câu hỏi thường gặp</strong>
+                                    </div>
+                                    <div class="paragraph_small text-color_secondary">
+                                      Xem các câu hỏi phổ biến.
+                                    </div>
+                                  </div>
+                                </a>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </li>
+                      <li id="w-node-_7433720f-7db7-ce79-1492-2e74223a9c8b-4d562d54"
+                        class="flex_horizontal w-node-_924cdebc-ea0e-6641-dac0-43c13aa188eb-3aa187d7">
+                        <a href="#" class="card-link is-inverse flex-child_expand w-inline-block">
+                          <div class="card_body">
+                            <div class="heading_h3">
+                              Khám phá sách đa dạng
+                            </div>
+                            <p class="paragraph_small text-color_inverse-secondary">
+                              Tìm, mượn, quản lý sách dễ dàng.
+                            </p>
+                            <div class="margin_top-auto">
+                              <div class="button-group">
+                                <div class="text-button is-secondary">
+                                  <div>Khám phá</div>
+                                  <div class="button_icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"
+                                      viewBox="0 0 16 16" fill="none">
+                                      <path d="M2 8H14.5M14.5 8L8.5 2M14.5 8L8.5 14" stroke="currentColor"
+                                        stroke-width="2" stroke-linejoin="round"></path>
+                                    </svg>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </nav>
+              </div>
+            </li>
+            <li class="nav_menu-list-item">
+              <a href="services.html" class="nav_link on-inverse w-inline-block">
+                <div>Giới thiệu</div>
+              </a>
+            </li>
+            <li class="nav_menu-list-item">
+              <a href="#" class="nav_link on-inverse w-inline-block">
+                <div>Tin tức</div>
+              </a>
+            </li>
+            <li class="nav_menu-list-item">
+              <div data-delay="0" data-hover="false" class="nav_dropdown-menu w-dropdown">
+                <div class="nav_link on-inverse w-dropdown-toggle">
+                  <div><a href="support.html">Hỗ trợ</a></div>
+                </div>
+                <div class="nav_dropdown-list w-dropdown-list">
+                  <div class="nav-menu_dropdown-list-wrapper">
+                    <ul role="list" class="flex_vertical margin-bottom_none w-list-unstyled">
+                      <li class="margin-bottom_none">
+                        <a href="support.html#faq" class="nav_dropdown-link w-inline-block">
+                          <div class="button_label">Câu hỏi thường gặp</div>
+                        </a>
+                      </li>
+                      <li class="margin-bottom_none">
+                        <a href="support.html#contact" class="nav_dropdown-link w-inline-block">
+                          <div class="button_label">Liên hệ</div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="nav_right">
+        <div class="button-group margin-top_none">
+          <a href="login.html" class="button on-inverse w-inline-block">
+            <div class="button_label">Đăng nhập</div>
+          </a>
+        </div>
+      </div>
+      <div class="nav_mobile-menu-button w-nav-button">
+        <div class="icon on-inverse">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+            <g class="nc-icon-wrapper" stroke-linecap="square" stroke-linejoin="miter" stroke-width="1.5" fill="none"
+              stroke="currentColor" stroke-miterlimit="10">
+              <line x1="1" y1="12" x2="23" y2="12" stroke="currentColor"></line>
+              <line x1="1" y1="5" x2="23" y2="5"></line>
+              <line x1="1" y1="19" x2="23" y2="19"></line>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+  <header class="section overflow_clip is-inverse">
+    <div id="w-node-f3056179-86c6-c654-99c3-7e8832fccc5a-32fccc59"
+      class="container w-node-dd37b5a1-c346-3668-f3d1-aec7d084c02e-0e70943c">
+      <div class="ix_parallax-speed--10">
+        <div class="header is-align-center">
+          <h1 class="heading_h1">
+            Quản lý thư viện dễ dàng<br />Tìm kiếm, mượn sách cực nhanh
+          </h1>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="position_sticky mobile-relative padding-top_xxlarge">
+        <div data-w-id="dd37b5a1-c346-3668-f3d1-aec7d084c035" class="ix_card-rotate-1">
+          <div class="card max-width_small margin-horizontal_auto on-inverse">
+            <div class="card_body">
+              <div class="heading_h4 text-align_center">Đăng ký siêu tốc</div>
+              <div class="image-ratio_1x1">
+                <img width="464" height="464" alt="[background image] image of librarystyle setting (for a bookstore)"
+                  src="./img/3.jpg"
+                  loading="lazy" data-aisg-image-id="645d072d-3257-49d7-9c4e-f1b995160946" class="image_cover" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="position_sticky mobile-relative padding-top_xxlarge">
+        <div data-w-id="dd37b5a1-c346-3668-f3d1-aec7d084c03d" class="ix_card-rotate-2 ix_backdrop-filter-blur">
+          <div class="card max-width_small margin-horizontal_auto backdrop-filter_blur on-inverse">
+            <div class="card_body">
+              <div class="heading_h4 text-align_center">
+                Tìm sách yêu thích
+              </div>
+              <div class="image-ratio_1x1">
+                <img width="464" height="464" alt="image of book collection (for a bookstore)"
+                  src="./img/thu vien.jpg"
+                  loading="lazy" data-aisg-image-id="bc285b05-0fa6-4c35-8048-0d314049a68d" class="image_cover" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="position_sticky mobile-relative padding-top_xxlarge">
+        <div data-w-id="dd37b5a1-c346-3668-f3d1-aec7d084c045" class="ix_card-rotate-3 ix_backdrop-filter-blur">
+          <div class="card max-width_small margin-horizontal_auto backdrop-filter_blur on-inverse">
+            <div class="card_body">
+              <div class="heading_h4 text-align_center">
+                Xem tình trạng sách
+              </div>
+              <div class="image-ratio_1x1">
+                <img width="464" height="464" alt="image of students using technology for edtech"
+                  src="./img/3.jpg"
+                  loading="lazy" data-aisg-image-id="185bc4fa-2a02-42f1-a73e-dfee243b98c9" class="image_cover" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container max-width_large">
+      <div class="margin-vertical_large text-align_center">
+        <p class="subheading">
+          Khám phá thư viện hiện đại, dễ dùng. Đăng nhập để mượn sách, kiểm
+          tra số lượng còn lại và lưu lại sách yêu thích. Hỗ trợ tận tình cho
+          học sinh.
+        </p>
+        <div class="button-group is-align-center">
+          <a href="login.html" class="button on-inverse w-button">Đăng nhập</a><a href="register.html"
+            class="button is-secondary on-inverse w-button">Đăng ký</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container">
+      <div class="w-layout-grid grid_2-col tablet-1-col gap-xxlarge">
+        <div id="w-node-_09e5e581-4ffc-7786-992c-3d0c874317b7-874317b4"
+          class="w-node-d770d11d-4167-acdd-2d42-cc83249f066f-0e70943c">
+          <h2 class="heading_h5">Được tin cậy bởi học sinh</h2>
+          <p class="paragraph_xlarge margin-bottom_none">
+            Nhiều trường và tổ chức chọn hệ thống quản lý thư viện của chúng
+            tôi vì giao diện thân thiện, dễ dùng. Mượn sách nhanh, tra cứu dễ,
+            hỗ trợ tận tình cho mọi học sinh.
+          </p>
+        </div>
+        <div class="w-layout-grid grid_3-col gap-large">
+          <div class="display_inline">
+            <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="20" viewBox="0 0 95 20" fill="none">
+              <g filter="url(#filter0_b_1136_3749)">
+                <path
+                  d="M9.74201 19.1014C8.442 19.1014 7.23367 18.8597 6.117 18.3764C5.00034 17.893 4.017 17.2264 3.167 16.3764C2.33367 15.5097 1.67534 14.5014 1.192 13.3514C0.725338 12.1847 0.492004 10.943 0.492004 9.62637C0.492004 8.29303 0.725338 7.0597 1.192 5.92637C1.67534 4.77637 2.33367 3.77637 3.167 2.92637C4.017 2.0597 5.00034 1.3847 6.117 0.901366C7.23367 0.418033 8.442 0.176367 9.74201 0.176367C11.042 0.176367 12.2503 0.418033 13.367 0.901366C14.4837 1.3847 15.467 2.0597 16.317 2.92637C17.167 3.77637 17.8253 4.77637 18.292 5.92637C18.7753 7.0597 19.017 8.29303 19.017 9.62637C19.017 10.943 18.7753 12.1847 18.292 13.3514C17.8253 14.5014 17.167 15.5097 16.317 16.3764C15.467 17.2264 14.4837 17.893 13.367 18.3764C12.2503 18.8597 11.042 19.1014 9.74201 19.1014ZM9.74201 17.2514C10.792 17.2514 11.7587 17.0597 12.642 16.6764C13.5253 16.2764 14.292 15.7347 14.942 15.0514C15.6087 14.368 16.1253 13.568 16.492 12.6514C16.8587 11.718 17.042 10.7097 17.042 9.62637C17.042 8.54303 16.8587 7.54303 16.492 6.62637C16.1253 5.69303 15.6087 4.8847 14.942 4.20137C14.292 3.50137 13.5253 2.96803 12.642 2.60137C11.7587 2.21803 10.792 2.02637 9.74201 2.02637C8.70867 2.02637 7.75034 2.21803 6.867 2.60137C5.98367 2.9847 5.20867 3.52637 4.542 4.22637C3.87534 4.9097 3.35867 5.7097 2.992 6.62637C2.62534 7.54303 2.442 8.54303 2.442 9.62637C2.442 10.7097 2.62534 11.718 2.992 12.6514C3.35867 13.568 3.87534 14.368 4.542 15.0514C5.20867 15.7347 5.98367 16.2764 6.867 16.6764C7.75034 17.0597 8.70867 17.2514 9.74201 17.2514ZM5.067 9.65137C5.067 8.6847 5.267 7.82637 5.667 7.07637C6.08367 6.32637 6.65034 5.74303 7.36701 5.32637C8.08367 4.9097 8.90034 4.70137 9.817 4.70137C11.067 4.70137 12.1003 5.0347 12.917 5.70137C13.7337 6.35137 14.2087 7.2347 14.342 8.35137H11.992C11.7253 7.30137 11.0253 6.77637 9.892 6.77637C9.15867 6.77637 8.55867 7.04303 8.092 7.57637C7.62534 8.09303 7.392 8.77637 7.392 9.62637C7.392 10.5097 7.60867 11.2097 8.042 11.7264C8.492 12.243 9.08367 12.5014 9.817 12.5014C11.0003 12.5014 11.7337 11.9764 12.017 10.9264H14.342C14.2587 11.643 14.0087 12.2764 13.592 12.8264C13.1753 13.3764 12.642 13.8097 11.992 14.1264C11.3587 14.4264 10.6337 14.5764 9.817 14.5764C8.88367 14.5764 8.05867 14.3764 7.342 13.9764C6.62534 13.5597 6.067 12.9847 5.667 12.2514C5.267 11.5014 5.067 10.6347 5.067 9.65137ZM35.5125 19.0764C33.7292 19.0764 32.1792 18.693 30.8625 17.9264C29.5625 17.143 28.5458 16.0514 27.8125 14.6514C27.0958 13.2347 26.7375 11.568 26.7375 9.65137C26.7375 7.75137 27.1042 6.09303 27.8375 4.67637C28.5875 3.2597 29.6375 2.1597 30.9875 1.37637C32.3375 0.593033 33.8958 0.201366 35.6625 0.201366C37.1125 0.201366 38.4125 0.468033 39.5625 1.00137C40.7125 1.5347 41.6625 2.2847 42.4125 3.25137C43.1625 4.20137 43.6375 5.3347 43.8375 6.65137H40.4625C40.1458 5.5847 39.5542 4.7597 38.6875 4.17637C37.8375 3.57637 36.7958 3.27637 35.5625 3.27637C34.4625 3.27637 33.4958 3.5347 32.6625 4.05137C31.8458 4.56803 31.2125 5.30137 30.7625 6.25137C30.3125 7.20137 30.0875 8.3347 30.0875 9.65137C30.0875 10.918 30.3125 12.0347 30.7625 13.0014C31.2125 13.9514 31.8458 14.693 32.6625 15.2264C33.4958 15.743 34.4625 16.0014 35.5625 16.0014C36.8125 16.0014 37.8792 15.7014 38.7625 15.1014C39.6625 14.5014 40.2625 13.693 40.5625 12.6764H43.8875C43.6542 13.943 43.1458 15.0597 42.3625 16.0264C41.5958 16.993 40.6208 17.743 39.4375 18.2764C38.2708 18.8097 36.9625 19.0764 35.5125 19.0764ZM62.9072 9.62637C62.9072 11.4764 62.5322 13.118 61.7822 14.5514C61.0322 15.968 59.9906 17.0764 58.6572 17.8764C57.3239 18.6764 55.7822 19.0764 54.0322 19.0764C52.2989 19.0764 50.7656 18.6764 49.4322 17.8764C48.0989 17.0764 47.0572 15.968 46.3072 14.5514C45.5739 13.1347 45.2072 11.5014 45.2072 9.65137C45.2072 7.7847 45.5822 6.14303 46.3322 4.72637C47.0822 3.29303 48.1156 2.17637 49.4322 1.37637C50.7656 0.576367 52.3072 0.176367 54.0572 0.176367C55.8072 0.176367 57.3406 0.576367 58.6572 1.37637C59.9906 2.17637 61.0322 3.2847 61.7822 4.70137C62.5322 6.11803 62.9072 7.7597 62.9072 9.62637ZM59.5572 9.62637C59.5572 8.32637 59.3322 7.20137 58.8822 6.25137C58.4322 5.30137 57.7989 4.56803 56.9822 4.05137C56.1656 3.51803 55.1906 3.25137 54.0572 3.25137C52.9406 3.25137 51.9656 3.51803 51.1322 4.05137C50.3156 4.56803 49.6822 5.30137 49.2322 6.25137C48.7822 7.20137 48.5572 8.32637 48.5572 9.62637C48.5572 10.9264 48.7822 12.0597 49.2322 13.0264C49.6822 13.9764 50.3156 14.7097 51.1322 15.2264C51.9656 15.743 52.9406 16.0014 54.0572 16.0014C55.1906 16.0014 56.1656 15.743 56.9822 15.2264C57.7989 14.693 58.4322 13.9514 58.8822 13.0014C59.3322 12.0347 59.5572 10.9097 59.5572 9.62637ZM68.6106 0.501367V18.7764H65.4106V0.501367H68.6106ZM72.6356 12.4764H67.8356V9.62637H71.9606C73.0606 9.62637 73.8939 9.35137 74.4606 8.80137C75.0439 8.2347 75.3356 7.45137 75.3356 6.45137C75.3356 5.45137 75.0439 4.6847 74.4606 4.15137C73.8939 3.61803 73.0772 3.35137 72.0106 3.35137H67.5356V0.501367H72.6356C73.8689 0.501367 74.9356 0.751367 75.8356 1.25137C76.7356 1.75137 77.4356 2.45137 77.9356 3.35137C78.4356 4.2347 78.6856 5.27637 78.6856 6.47637C78.6856 7.64303 78.4356 8.6847 77.9356 9.60137C77.4356 10.5014 76.7356 11.2097 75.8356 11.7264C74.9356 12.2264 73.8689 12.4764 72.6356 12.4764ZM85.2774 11.5764L79.1024 0.501367H82.6774L86.2774 7.15137C86.4107 7.40137 86.5274 7.6347 86.6274 7.85137C86.7274 8.06803 86.8274 8.2847 86.9274 8.50137C87.0107 8.35137 87.0774 8.2097 87.1274 8.07637C87.1774 7.94303 87.2357 7.8097 87.3024 7.67637C87.3857 7.52637 87.4774 7.35137 87.5774 7.15137L91.1524 0.501367H94.6274L88.4774 11.5764V18.7764H85.2774V11.5764Z"
+                  fill="currentColor"></path>
+              </g>
+              <defs>
+                <filter id="filter0_b_1136_3749" x="-3.508" y="-3.82324" width="102.135" height="26.9248"
+                  filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                  <feflood flood-opacity="0" result="BackgroundImageFix"></feflood>
+                  <fegaussianblur in="BackgroundImageFix" stdDeviation="2"></fegaussianblur>
+                  <fecomposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_1136_3749"></fecomposite>
+                  <feblend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_1136_3749" result="shape">
+                  </feblend>
+                </filter>
+              </defs>
+            </svg>
+          </div>
+          <div class="display_inline">
+            <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="34" viewBox="0 0 104 34" fill="none">
+              <g filter="url(#filter0_b_1136_3746)">
+                <rect x="1.67465" y="1.11026" width="100.701" height="31.3321" rx="15.6661" stroke="currentColor"
+                  stroke-width="2.23223"></rect>
+                <path d="M16.4811 12.4669H12.9854V9.93555H22.4679V12.4669H18.9321V23.6169H16.4811V12.4669Z"
+                  fill="currentColor"></path>
+                <path
+                  d="M32.8115 23.6169H30.2801V17.9113H25.8804V23.6169H23.329V9.93555H25.8804V15.621H30.2801V9.93555H32.8115V23.6169Z"
+                  fill="currentColor"></path>
+                <path
+                  d="M36.9979 21.3065H43.8084V23.6169H34.4063V9.93555H43.8084V12.2459H36.9979V15.621H43.8084V17.9113H36.9979V21.3065Z"
+                  fill="currentColor"></path>
+                <path
+                  d="M45.884 16.5251C45.884 16.0295 46.0045 15.6813 46.2456 15.4804C46.4867 15.2795 46.7746 15.1791 47.1095 15.1791C47.4577 15.1791 47.7524 15.2795 47.9934 15.4804C48.2479 15.6813 48.3752 16.0295 48.3752 16.5251C48.3752 17.0072 48.2479 17.3555 47.9934 17.5698C47.7524 17.7841 47.4577 17.8912 47.1095 17.8912C46.7746 17.8912 46.4867 17.7841 46.2456 17.5698C46.0045 17.3555 45.884 17.0072 45.884 16.5251Z"
+                  fill="currentColor"></path>
+                <path
+                  d="M55.9808 9.93555C56.5032 9.93555 56.992 10.036 57.4474 10.2369C57.9028 10.4244 58.2912 10.6856 58.6126 11.0204C58.9474 11.3552 59.2086 11.7503 59.3961 12.2057C59.597 12.6611 59.6975 13.1433 59.6975 13.6522V14.2549C59.6975 14.7639 59.597 15.246 59.3961 15.7014C59.2086 16.1434 58.9474 16.5385 58.6126 16.8867C58.2912 17.2215 57.9028 17.4827 57.4474 17.6702C56.992 17.8577 56.5032 17.9515 55.9808 17.9515H52.5253V23.6169H50.1145V9.93555H55.9808ZM52.5253 12.3263V15.5608H55.579C56.1549 15.5608 56.5768 15.4201 56.8447 15.1389C57.1126 14.8576 57.2465 14.4625 57.2465 13.9536C57.2465 13.4714 57.1126 13.083 56.8447 12.7883C56.5768 12.4803 56.1549 12.3263 55.579 12.3263H52.5253Z"
+                  fill="currentColor"></path>
+                <path
+                  d="M67.0302 21.5275H63.3537L62.8515 23.6169H60.4206L63.9363 9.93555H66.548L69.9232 23.6169H67.5123L67.0302 21.5275ZM63.8359 19.4984H66.5681L65.3024 13.9134H65.1618L63.8359 19.4984Z"
+                  fill="currentColor"></path>
+                <path
+                  d="M77.3601 21.5275H73.6836L73.1814 23.6169H70.7505L74.2662 9.93555H76.8779L80.2531 23.6169H77.8422L77.3601 21.5275ZM74.1658 19.4984H76.898L75.6323 13.9134H75.4917L74.1658 19.4984Z"
+                  fill="currentColor"></path>
+                <path
+                  d="M85.902 16.6858L88.4735 20.1614C88.9155 20.7507 89.3508 21.3333 89.7794 21.9092C90.2079 22.4851 90.6365 23.0544 91.0651 23.6169H88.3931L84.2948 18.2127H84.1742V23.6169H81.5826V9.93555H84.1742V15.3398H84.2948L88.3931 9.93555H91.045L85.902 16.6858Z"
+                  fill="currentColor"></path>
+              </g>
+              <defs>
+                <filter id="filter0_b_1136_3746" x="-3.44147" y="-4.00586" width="110.933" height="41.5645"
+                  filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                  <feflood flood-opacity="0" result="BackgroundImageFix"></feflood>
+                  <fegaussianblur in="BackgroundImageFix" stdDeviation="2"></fegaussianblur>
+                  <fecomposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_1136_3746"></fecomposite>
+                  <feblend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_1136_3746" result="shape">
+                  </feblend>
+                </filter>
+              </defs>
+            </svg>
+          </div>
+          <div class="display_inline">
+            <svg xmlns="http://www.w3.org/2000/svg" width="100$" height="25" viewBox="0 0 167 25" fill="none">
+              <g filter="url(#filter0_b_1136_3735)">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M22.8769 9.76652L12.4794 0.968582C12.3349 0.846364 12.1519 0.779297 11.9627 0.779297C11.7735 0.779297 11.5904 0.846364 11.446 0.968582L1.04844 9.76652C0.959651 9.84166 0.888321 9.93526 0.839421 10.0408C0.790521 10.1463 0.765228 10.2613 0.765305 10.3776V23.9744C0.765305 24.1865 0.849571 24.3899 0.999564 24.5399C1.14956 24.6899 1.35299 24.7742 1.56512 24.7742H22.3602C22.5724 24.7742 22.7758 24.6899 22.9258 24.5399C23.0758 24.3899 23.1601 24.1865 23.1601 23.9744V10.3776C23.1601 10.2613 23.1348 10.1463 23.0859 10.0408C23.037 9.93526 22.9657 9.84166 22.8769 9.76652ZM12.7626 8.77802H11.163V11.1775H12.7626V8.77802ZM7.96388 8.77802H9.56351V11.1775H7.96388V8.77802ZM15.9621 8.77802H14.3625V11.1775H15.9621V8.77802ZM7.16414 12.7771H18.3615C18.8414 12.7771 19.1613 13.097 19.1613 13.5769V15.1765C19.1613 16.5362 18.1216 17.576 16.7619 17.576V19.1756C16.7619 20.5353 15.7221 21.575 14.3624 21.575H8.76376C7.40408 21.575 6.36432 20.5353 6.36432 19.1756V13.5769C6.36432 13.097 6.68425 12.7771 7.16414 12.7771ZM16.7619 15.9763C17.2418 15.9763 17.5617 15.6564 17.5617 15.1765V14.3767H16.7619V15.9763Z"
+                  fill="currentColor"></path>
+                <path
+                  d="M36.7809 22.0163C35.5172 22.0163 34.3734 21.7604 33.3497 21.2485C32.3259 20.7206 31.5101 19.9448 30.9022 18.921C30.3104 17.8973 30.0144 16.6176 30.0144 15.0819C30.0304 13.5783 30.3344 12.2986 30.9262 11.2428C31.5181 10.1871 32.3259 9.38727 33.3497 8.8434C34.3734 8.29953 35.5411 8.02759 36.8528 8.02759C38.1005 8.02759 39.1643 8.25154 40.0441 8.69943C40.9239 9.14733 41.6277 9.75519 42.1556 10.523C42.6995 11.2908 43.0514 12.1546 43.2113 13.1144H40.6919C40.58 12.4106 40.316 11.8587 39.9001 11.4588C39.5002 11.0429 39.0283 10.755 38.4845 10.595C37.9406 10.419 37.3967 10.3311 36.8528 10.3311C35.4292 10.3311 34.3334 10.731 33.5656 11.5308C32.8138 12.3306 32.4379 13.4583 32.4379 14.914C32.4379 16.4656 32.8058 17.6573 33.5416 18.4891C34.2934 19.3209 35.3812 19.7368 36.8048 19.7368C37.3967 19.7368 37.9726 19.6489 38.5324 19.4729C39.0923 19.281 39.5722 18.977 39.9721 18.5611C40.372 18.1292 40.628 17.5534 40.7399 16.8335H43.2833C43.1074 17.8253 42.7475 18.7131 42.2036 19.4969C41.6757 20.2647 40.9559 20.8806 40.0441 21.3445C39.1483 21.7924 38.0606 22.0163 36.7809 22.0163ZM51.6229 22.1123C49.4474 22.1123 47.7838 21.4804 46.632 20.2167C45.4803 18.937 44.9044 17.2174 44.9044 15.0579C44.9044 13.6343 45.1524 12.4026 45.6483 11.3628C46.1442 10.3071 46.888 9.49125 47.8798 8.91538C48.8875 8.32352 50.1352 8.02759 51.6229 8.02759C53.8304 8.02759 55.502 8.66744 56.6377 9.94714C57.7734 11.2108 58.3413 12.9144 58.3413 15.0579C58.3413 16.4496 58.0854 17.6813 57.5735 18.7531C57.0616 19.8088 56.3098 20.6326 55.318 21.2245C54.3262 21.8164 53.0945 22.1123 51.6229 22.1123ZM51.5989 19.7608C53.0385 19.7608 54.1183 19.3129 54.8381 18.4172C55.5739 17.5214 55.9419 16.4016 55.9419 15.0579C55.9419 14.1462 55.7819 13.3383 55.462 12.6345C55.142 11.9147 54.6622 11.3548 54.0223 10.9549C53.3825 10.539 52.5746 10.3311 51.5989 10.3311C50.1912 10.3311 49.1195 10.763 48.3836 11.6267C47.6478 12.4905 47.2799 13.6343 47.2799 15.0579C47.2799 15.9377 47.4319 16.7375 47.7358 17.4574C48.0557 18.1612 48.5356 18.7211 49.1754 19.137C49.8153 19.5529 50.6231 19.7608 51.5989 19.7608ZM63.6034 21.7764L61.2039 21.7764V8.26754L70.8257 8.26754V10.379L63.6034 10.379V13.6903L69.1221 13.6903V15.6818L63.6034 15.6818V21.7764ZM75.6118 21.7764H73.2124V8.26754L82.8341 8.26754V10.379L75.6118 10.379V13.6903L81.1305 13.6903V15.6818L75.6118 15.6818V21.7764ZM87.6609 19.8088H95.1232V21.7764H85.2375V8.26754L94.8832 8.26754V10.379L87.6609 10.379V13.9302L93.2036 13.9302V15.9457L87.6609 15.9457V19.8088ZM100.161 19.8088L107.624 19.8088V21.7764L97.738 21.7764V8.26754L107.384 8.26754V10.379L100.161 10.379V13.9302L105.704 13.9302V15.9457L100.161 15.9457V19.8088ZM112.83 21.7764H110.358V8.26754H112.83V13.9542H119.236V8.26754H121.684V21.7764H119.236V15.8498H112.83V21.7764ZM124.009 21.7764L128.328 8.26754L132.335 8.26754L136.774 21.7764H134.158L133.007 17.9613L127.752 17.9613L126.6 21.7764H124.009ZM130.367 9.29929L128.328 16.0657H132.431L130.367 9.29929ZM144.774 22.1123C142.854 22.1123 141.39 21.5844 140.383 20.5287C139.391 19.4569 138.895 17.9533 138.895 16.0177V8.26754H141.51V15.9937C141.51 16.9855 141.67 17.7533 141.99 18.2972C142.31 18.8411 142.718 19.225 143.214 19.4489C143.71 19.6729 144.23 19.7848 144.774 19.7848C145.381 19.7848 145.933 19.6809 146.429 19.4729C146.925 19.249 147.317 18.865 147.605 18.3212C147.909 17.7773 148.061 17.0015 148.061 15.9937V8.26754L150.652 8.26754V16.0177C150.652 17.9853 150.156 19.4969 149.164 20.5527C148.189 21.5924 146.725 22.1123 144.774 22.1123ZM158.996 22.0403C158.26 22.0403 157.532 21.9523 156.812 21.7764C156.108 21.6004 155.468 21.3285 154.893 20.9606C154.317 20.5926 153.861 20.1128 153.525 19.5209C153.189 18.913 153.013 18.1852 152.997 17.3374H155.468C155.468 17.4174 155.5 17.5933 155.564 17.8653C155.628 18.1212 155.772 18.4012 155.996 18.7051C156.236 19.009 156.604 19.273 157.1 19.4969C157.612 19.7208 158.3 19.8328 159.164 19.8328C160.107 19.8328 160.803 19.6569 161.251 19.3049C161.715 18.953 161.947 18.5771 161.947 18.1772C161.947 17.7293 161.787 17.3774 161.467 17.1215C161.163 16.8495 160.747 16.6336 160.219 16.4736C159.707 16.2977 159.14 16.1377 158.516 15.9937C157.908 15.8498 157.292 15.6898 156.668 15.5138C156.06 15.3219 155.5 15.0739 154.989 14.77C154.493 14.4501 154.101 14.0422 153.813 13.5463C153.525 13.0504 153.397 12.4186 153.429 11.6507C153.509 10.515 154.053 9.62722 155.061 8.98737C156.068 8.34752 157.404 8.02759 159.068 8.02759C160.027 8.02759 160.915 8.20355 161.731 8.55547C162.563 8.89139 163.227 9.40327 163.723 10.0911C164.234 10.763 164.49 11.6267 164.49 12.6825H162.115C162.115 12.1866 162.003 11.7867 161.779 11.4828C161.555 11.1629 161.267 10.9229 160.915 10.763C160.579 10.587 160.219 10.475 159.835 10.427C159.452 10.363 159.108 10.3311 158.804 10.3311C158.004 10.3311 157.34 10.467 156.812 10.739C156.3 11.0109 156.044 11.4108 156.044 11.9387C156.028 12.3866 156.18 12.7465 156.5 13.0184C156.82 13.2904 157.244 13.5063 157.772 13.6663C158.3 13.8262 158.876 13.9702 159.5 14.0982C160.123 14.2261 160.747 14.3861 161.371 14.5781C161.995 14.754 162.563 14.994 163.075 15.2979C163.587 15.5858 163.986 15.9857 164.274 16.4976C164.562 16.9935 164.682 17.6413 164.634 18.4411C164.57 19.5769 164.018 20.4647 162.979 21.1045C161.939 21.7284 160.611 22.0403 158.996 22.0403Z"
+                  fill="currentColor"></path>
+              </g>
+              <defs>
+                <filter id="filter0_b_1136_3735" x="-3.2347" y="-3.2207" width="173.793" height="31.9951"
+                  filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                  <feflood flood-opacity="0" result="BackgroundImageFix"></feflood>
+                  <fegaussianblur in="BackgroundImageFix" stdDeviation="2"></fegaussianblur>
+                  <fecomposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_1136_3735"></fecomposite>
+                  <feblend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_1136_3735" result="shape">
+                  </feblend>
+                </filter>
+              </defs>
+            </svg>
+          </div>
+          <div class="display_inline">
+            <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="17" viewBox="0 0 104 17" fill="none">
+              <g filter="url(#filter0_b_1136_3748)">
+                <path
+                  d="M0.164005 0.568366H11.472V2.94437H2.914V7.05837H10.834V9.30237H2.914V13.9004H11.626V16.2764H0.164005V0.568366ZM24.1854 5.56237C24.0681 5.1077 23.9068 4.6897 23.7014 4.30837C23.4961 3.92703 23.2321 3.59703 22.9094 3.31837C22.5868 3.0397 22.2054 2.82703 21.7654 2.68037C21.3401 2.51903 20.8414 2.43837 20.2694 2.43837C19.4334 2.43837 18.7074 2.60703 18.0914 2.94437C17.4901 3.2817 16.9988 3.73637 16.6174 4.30837C16.2361 4.8657 15.9501 5.5037 15.7594 6.22237C15.5834 6.94103 15.4954 7.67437 15.4954 8.42237C15.4954 9.17037 15.5834 9.9037 15.7594 10.6224C15.9501 11.341 16.2361 11.9864 16.6174 12.5584C16.9988 13.1157 17.4901 13.563 18.0914 13.9004C18.7074 14.2377 19.4334 14.4064 20.2694 14.4064C20.8854 14.4064 21.4281 14.3037 21.8974 14.0984C22.3668 13.8784 22.7701 13.585 23.1074 13.2184C23.4448 12.837 23.7088 12.397 23.8994 11.8984C24.0901 11.3997 24.2148 10.8644 24.2734 10.2924H26.9574C26.8988 11.231 26.6934 12.089 26.3414 12.8664C26.0041 13.6437 25.5421 14.3184 24.9554 14.8904C24.3688 15.4477 23.6794 15.8804 22.8874 16.1884C22.0954 16.4964 21.2228 16.6504 20.2694 16.6504C19.0961 16.6504 18.0401 16.4377 17.1014 16.0124C16.1774 15.5724 15.3928 14.9784 14.7474 14.2304C14.1021 13.4824 13.6034 12.6097 13.2514 11.6124C12.9141 10.615 12.7454 9.5517 12.7454 8.42237C12.7454 7.3077 12.9141 6.2517 13.2514 5.25437C13.6034 4.25703 14.1021 3.38437 14.7474 2.63637C15.3928 1.88837 16.1774 1.29437 17.1014 0.854366C18.0401 0.414367 19.0961 0.194367 20.2694 0.194367C21.1494 0.194367 21.9781 0.319033 22.7554 0.568366C23.5328 0.803033 24.2148 1.15503 24.8014 1.62437C25.4028 2.07903 25.8868 2.63637 26.2534 3.29637C26.6201 3.95637 26.8474 4.7117 26.9354 5.56237H24.1854ZM28.9524 0.568366H31.7024V6.81637H38.8524V0.568366H41.6024V16.2764H38.8524V9.19237H31.7024V16.2764H28.9524V0.568366ZM51.1433 2.43837C50.3073 2.43837 49.5813 2.60703 48.9653 2.94437C48.364 3.2817 47.8727 3.73637 47.4913 4.30837C47.11 4.8657 46.824 5.5037 46.6333 6.22237C46.4573 6.94103 46.3693 7.67437 46.3693 8.42237C46.3693 9.17037 46.4573 9.9037 46.6333 10.6224C46.824 11.341 47.11 11.9864 47.4913 12.5584C47.8727 13.1157 48.364 13.563 48.9653 13.9004C49.5813 14.2377 50.3073 14.4064 51.1433 14.4064C51.9793 14.4064 52.698 14.2377 53.2993 13.9004C53.9153 13.563 54.414 13.1157 54.7953 12.5584C55.1767 11.9864 55.4553 11.341 55.6313 10.6224C55.822 9.9037 55.9173 9.17037 55.9173 8.42237C55.9173 7.67437 55.822 6.94103 55.6313 6.22237C55.4553 5.5037 55.1767 4.8657 54.7953 4.30837C54.414 3.73637 53.9153 3.2817 53.2993 2.94437C52.698 2.60703 51.9793 2.43837 51.1433 2.43837ZM51.1433 0.194367C52.3167 0.194367 53.3653 0.414367 54.2893 0.854366C55.228 1.29437 56.02 1.88837 56.6653 2.63637C57.3107 3.38437 57.802 4.25703 58.1393 5.25437C58.4913 6.2517 58.6673 7.3077 58.6673 8.42237C58.6673 9.5517 58.4913 10.615 58.1393 11.6124C57.802 12.6097 57.3107 13.4824 56.6653 14.2304C56.02 14.9784 55.228 15.5724 54.2893 16.0124C53.3653 16.4377 52.3167 16.6504 51.1433 16.6504C49.97 16.6504 48.914 16.4377 47.9753 16.0124C47.0513 15.5724 46.2667 14.9784 45.6213 14.2304C44.976 13.4824 44.4773 12.6097 44.1253 11.6124C43.788 10.615 43.6193 9.5517 43.6193 8.42237C43.6193 7.3077 43.788 6.2517 44.1253 5.25437C44.4773 4.25703 44.976 3.38437 45.6213 2.63637C46.2667 1.88837 47.0513 1.29437 47.9753 0.854366C48.914 0.414367 49.97 0.194367 51.1433 0.194367ZM60.7302 0.568366H72.0382V2.94437H63.4802V7.05837H71.4002V9.30237H63.4802V13.9004H72.1922V16.2764H60.7302V0.568366ZM75.9516 11.0404C75.9516 11.6417 76.0543 12.155 76.2596 12.5804C76.4649 13.0057 76.7509 13.3577 77.1176 13.6364C77.4843 13.9004 77.9023 14.0984 78.3716 14.2304C78.8556 14.3477 79.3763 14.4064 79.9336 14.4064C80.5349 14.4064 81.0483 14.3404 81.4736 14.2084C81.8989 14.0617 82.2436 13.8784 82.5076 13.6584C82.7716 13.4384 82.9623 13.189 83.0796 12.9104C83.1969 12.617 83.2556 12.3237 83.2556 12.0304C83.2556 11.429 83.1163 10.989 82.8376 10.7104C82.5736 10.417 82.2803 10.2117 81.9576 10.0944C81.4003 9.88903 80.7476 9.69837 79.9996 9.52237C79.2663 9.3317 78.3569 9.0897 77.2716 8.79637C76.5969 8.62037 76.0323 8.39303 75.5776 8.11437C75.1376 7.82103 74.7856 7.49837 74.5216 7.14637C74.2576 6.79437 74.0669 6.42037 73.9496 6.02437C73.8469 5.62837 73.7956 5.22503 73.7956 4.81437C73.7956 4.02237 73.9569 3.34037 74.2796 2.76837C74.6169 2.1817 75.0569 1.6977 75.5996 1.31637C76.1423 0.935033 76.7583 0.656366 77.4476 0.480366C78.1369 0.2897 78.8336 0.194367 79.5376 0.194367C80.3589 0.194367 81.1289 0.304367 81.8476 0.524367C82.5809 0.7297 83.2189 1.04503 83.7616 1.47037C84.3189 1.8957 84.7589 2.4237 85.0816 3.05437C85.4043 3.67037 85.5656 4.38903 85.5656 5.21037H82.8156C82.7423 4.19837 82.3976 3.48703 81.7816 3.07637C81.1656 2.65103 80.3809 2.43837 79.4276 2.43837C79.1049 2.43837 78.7749 2.47503 78.4376 2.54837C78.1003 2.60703 77.7923 2.71703 77.5136 2.87837C77.2349 3.02503 77.0003 3.23037 76.8096 3.49437C76.6336 3.75837 76.5456 4.08837 76.5456 4.48437C76.5456 5.0417 76.7143 5.4817 77.0516 5.80437C77.4036 6.11237 77.8583 6.34703 78.4156 6.50837C78.4743 6.52303 78.7016 6.58903 79.0976 6.70637C79.5083 6.80903 79.9629 6.92637 80.4616 7.05837C80.9603 7.19037 81.4443 7.32237 81.9136 7.45437C82.3976 7.5717 82.7423 7.6597 82.9476 7.71837C83.4609 7.8797 83.9083 8.0997 84.2896 8.37837C84.6709 8.65703 84.9863 8.9797 85.2356 9.34637C85.4996 9.69837 85.6903 10.0797 85.8076 10.4904C85.9396 10.901 86.0056 11.3117 86.0056 11.7224C86.0056 12.6024 85.8223 13.3577 85.4556 13.9884C85.1036 14.6044 84.6343 15.1104 84.0476 15.5064C83.4609 15.9024 82.7936 16.1884 82.0456 16.3644C81.2976 16.555 80.5349 16.6504 79.7576 16.6504C78.8629 16.6504 78.0196 16.5404 77.2276 16.3204C76.4356 16.1004 75.7463 15.763 75.1596 15.3084C74.5729 14.8537 74.1036 14.2744 73.7516 13.5704C73.3996 12.8517 73.2163 12.0084 73.2016 11.0404H75.9516ZM101.415 8.42237C101.415 7.42503 101.254 6.50837 100.931 5.67237C100.609 4.83637 100.161 4.1177 99.5892 3.51637C99.0172 2.91503 98.3499 2.45303 97.5872 2.13037C96.8246 1.79303 96.0032 1.62437 95.1232 1.62437C94.2286 1.62437 93.3926 1.79303 92.6152 2.13037C91.8526 2.45303 91.1852 2.91503 90.6132 3.51637C90.0412 4.1177 89.5939 4.83637 89.2712 5.67237C88.9486 6.50837 88.7872 7.42503 88.7872 8.42237C88.7872 9.36103 88.9339 10.241 89.2272 11.0624C89.5206 11.8837 89.9386 12.6024 90.4812 13.2184C91.0386 13.8344 91.7059 14.3257 92.4832 14.6924C93.2606 15.0444 94.1406 15.2204 95.1232 15.2204C96.0032 15.2204 96.8246 15.059 97.5872 14.7364C98.3499 14.399 99.0172 13.9297 99.5892 13.3284C100.161 12.727 100.609 12.0157 100.931 11.1944C101.254 10.3584 101.415 9.43437 101.415 8.42237ZM103.175 8.42237C103.175 9.65437 102.955 10.7764 102.515 11.7884C102.09 12.8004 101.503 13.6657 100.755 14.3844C100.022 15.103 99.1639 15.6604 98.1812 16.0564C97.2132 16.4524 96.1939 16.6504 95.1232 16.6504C93.9352 16.6504 92.8426 16.445 91.8452 16.0344C90.8626 15.609 90.0119 15.0297 89.2932 14.2964C88.5892 13.563 88.0319 12.6977 87.6212 11.7004C87.2252 10.6884 87.0272 9.5957 87.0272 8.42237C87.0272 7.19037 87.2399 6.06837 87.6652 5.05637C88.1052 4.04437 88.6919 3.17903 89.4252 2.46037C90.1732 1.7417 91.0386 1.18437 92.0212 0.788366C93.0039 0.392367 94.0379 0.194367 95.1232 0.194367C96.1939 0.194367 97.2132 0.392367 98.1812 0.788366C99.1639 1.18437 100.022 1.7417 100.755 2.46037C101.503 3.17903 102.09 4.04437 102.515 5.05637C102.955 6.06837 103.175 7.19037 103.175 8.42237ZM95.1672 7.96037C95.4459 7.96037 95.7099 7.95303 95.9592 7.93837C96.2232 7.90903 96.4506 7.84303 96.6412 7.74037C96.8319 7.6377 96.9859 7.49837 97.1032 7.32237C97.2206 7.1317 97.2792 6.8677 97.2792 6.53037C97.2792 6.2517 97.2132 6.0317 97.0812 5.87037C96.9639 5.70903 96.8099 5.58437 96.6192 5.49637C96.4286 5.40837 96.2159 5.35703 95.9812 5.34237C95.7466 5.31303 95.5192 5.29837 95.2992 5.29837H93.4952V7.96037H95.1672ZM93.4952 13.1304H91.9992V4.02237H95.4532C96.5532 4.02237 97.3819 4.2277 97.9392 4.63837C98.4966 5.04903 98.7752 5.71637 98.7752 6.64037C98.7752 7.4617 98.5479 8.06303 98.0932 8.44437C97.6386 8.8257 97.0739 9.05303 96.3992 9.12637L98.9512 13.1304H97.2572L94.9032 9.23637H93.4952V13.1304Z"
+                  fill="currentColor"></path>
+              </g>
+              <defs>
+                <filter id="filter0_b_1136_3748" x="-3.836" y="-3.80566" width="111.011" height="24.4561"
+                  filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                  <feflood flood-opacity="0" result="BackgroundImageFix"></feflood>
+                  <fegaussianblur in="BackgroundImageFix" stdDeviation="2"></fegaussianblur>
+                  <fecomposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_1136_3748"></fecomposite>
+                  <feblend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_1136_3748" result="shape">
+                  </feblend>
+                </filter>
+              </defs>
+            </svg>
+          </div>
+          <div class="display_inline">
+            <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="27" viewBox="0 0 162 27" fill="none">
+              <g filter="url(#filter0_b_1136_3728)">
+                <g clip-path="url(#clip0_1136_3728)">
+                  <path
+                    d="M13.7245 0.551758C11.1089 0.551758 8.55212 1.32736 6.37736 2.78049C4.20261 4.23361 2.50759 6.299 1.50666 8.71545C0.50573 11.1319 0.243841 13.7909 0.754111 16.3562C1.26438 18.9215 2.52389 21.2779 4.37337 23.1274C6.22285 24.9769 8.57923 26.2364 11.1445 26.7466C13.7098 27.2569 16.3688 26.995 18.7853 25.9941C21.2017 24.9932 23.2671 23.2981 24.7203 21.1234C26.1734 18.9486 26.949 16.3918 26.949 13.7762C26.949 10.2689 25.5557 6.90519 23.0756 4.42512C20.5955 1.94505 17.2318 0.551758 13.7245 0.551758ZM13.7245 23.6946C11.7628 23.6946 9.84521 23.1129 8.21415 22.0231C6.58308 20.9332 5.31182 19.3842 4.56112 17.5718C3.81042 15.7595 3.614 13.7652 3.99671 11.8413C4.37941 9.9173 5.32404 8.15001 6.71115 6.7629C8.09826 5.37579 9.86554 4.43116 11.7895 4.04846C13.7135 3.66576 15.7077 3.86217 17.5201 4.61287C19.3324 5.36357 20.8815 6.63483 21.9713 8.2659C23.0612 9.89697 23.6429 11.8146 23.6429 13.7762C23.6399 16.4059 22.594 18.9269 20.7346 20.7864C18.8752 22.6458 16.3541 23.6917 13.7245 23.6946Z"
+                    fill="currentColor"></path>
+                  <path
+                    d="M13.7245 15.9804C14.9418 15.9804 15.9286 14.9936 15.9286 13.7763C15.9286 12.5591 14.9418 11.5723 13.7245 11.5723C12.5072 11.5723 11.5204 12.5591 11.5204 13.7763C11.5204 14.9936 12.5072 15.9804 13.7245 15.9804Z"
+                    fill="currentColor"></path>
+                  <path
+                    d="M13.7245 6.0625C12.1988 6.0625 10.7073 6.51494 9.43867 7.36259C8.17006 8.21025 7.1813 9.41505 6.59742 10.8247C6.01355 12.2343 5.86078 13.7853 6.15844 15.2818C6.45609 16.7782 7.19081 18.1527 8.26967 19.2316C9.34853 20.3105 10.7231 21.0452 12.2195 21.3428C13.7159 21.6405 15.267 21.4877 16.6766 20.9039C18.0862 20.32 19.291 19.3312 20.1387 18.0626C20.9863 16.794 21.4388 15.3025 21.4388 13.7768C21.4364 11.7315 20.6229 9.77074 19.1767 8.32454C17.7305 6.87834 15.7697 6.06483 13.7245 6.0625ZM13.7245 18.1849C12.8526 18.1849 12.0004 17.9264 11.2754 17.442C10.5505 16.9577 9.98552 16.2692 9.65188 15.4637C9.31824 14.6582 9.23094 13.7719 9.40103 12.9168C9.57112 12.0617 9.99096 11.2762 10.6075 10.6597C11.2239 10.0433 12.0094 9.62341 12.8645 9.45332C13.7196 9.28323 14.6059 9.37053 15.4114 9.70417C16.2169 10.0378 16.9054 10.6028 17.3897 11.3277C17.8741 12.0527 18.1327 12.9049 18.1327 13.7768C18.1327 14.9459 17.6682 16.0671 16.8415 16.8938C16.0148 17.7205 14.8936 18.1849 13.7245 18.1849Z"
+                    fill="currentColor"></path>
+                </g>
+                <path
+                  d="M53.2481 21.5782H47.7731V18.4572H52.9307V15.442H47.7731V12.4533H52.9307V9.33233H47.7731V6.31714H53.2481L56.2633 8.14212V12.6649L53.7771 13.9345L56.2633 15.1247V19.7532L53.2481 21.5782ZM41.3196 16.6322V18.4572H46.4771V21.5782H41.0022L37.8812 19.7532V16.6322H41.3196ZM37.987 11.1573V8.14212L41.0022 6.31714H46.4771V9.33233H41.3196V11.1573H37.987ZM46.4771 15.442H43.1446V12.4533H46.4771V15.442ZM75.7547 19.7003L72.766 21.5253H67.291V18.4308H72.5544V15.442H67.291V12.4269H72.766L75.7547 14.2518V19.7003ZM72.4486 11.1573V9.30588H67.291V6.31714H72.766L75.7547 8.14212V11.1573H72.4486ZM57.5578 8.14212L60.5466 6.31714H66.0215V9.30588H60.8639V12.4269H66.0215V15.442H60.8639V18.4308H66.0215V21.5253H60.8639L57.5578 19.7003V8.14212ZM96.9842 8.16857V19.7268L93.969 21.5518H88.3618V18.5366H93.6516V10.2316L88.3618 15.8388V11.2102L89.9752 9.35878H88.4676V6.34359H93.6516L96.9842 8.16857ZM81.9876 17.6638L87.1716 12.1624V16.7116L85.664 18.5366H87.1716V21.5518H83.4952H81.6702L78.655 19.7268V8.16857L81.9876 6.34359H87.1716V9.35878H81.9876V17.6638ZM100.41 6.34359H103.743V18.4572H108.768V21.5518H100.41V6.34359ZM110.17 18.4572V21.5518H118.634V18.4572H110.17ZM119.687 8.16857V21.5518H123.02V15.4685H128.151V12.4533H123.02V9.33233H128.151V6.34359H122.702L119.687 8.16857ZM137.91 8.16857V21.5518H134.578V15.4685H129.341V12.4533H134.578V9.33233H129.341V6.34359H134.789L137.91 8.16857ZM141.339 6.34359H149.803V9.33233H144.672V12.4533H149.803V15.4685H144.672V18.4572H149.803V21.5518H141.339V6.34359ZM159.562 19.7532V15.1247L157.076 13.9609L159.562 12.7707V8.16857L156.574 6.34359H151.099V9.33233H156.23V12.4533H151.099V15.4685H156.23V18.4572H151.099V21.5518H156.574L159.562 19.7532Z"
+                  fill="currentColor"></path>
+              </g>
+              <defs>
+                <filter id="filter0_b_1136_3728" x="-3.5" y="-3.44824" width="169.265" height="34.4492"
+                  filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                  <feflood flood-opacity="0" result="BackgroundImageFix"></feflood>
+                  <fegaussianblur in="BackgroundImageFix" stdDeviation="2"></fegaussianblur>
+                  <fecomposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_1136_3728"></fecomposite>
+                  <feblend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_1136_3728" result="shape">
+                  </feblend>
+                </filter>
+                <clippath id="clip0_1136_3728">
+                  <rect width="26.449" height="26.449" fill="currentColor" transform="translate(0.5 0.551758)"></rect>
+                </clippath>
+              </defs>
+            </svg>
+          </div>
+          <div class="display_inline">
+            <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="20" viewBox="0 0 95 20" fill="none">
+              <g filter="url(#filter0_b_1136_3749)">
+                <path
+                  d="M9.74201 19.1014C8.442 19.1014 7.23367 18.8597 6.117 18.3764C5.00034 17.893 4.017 17.2264 3.167 16.3764C2.33367 15.5097 1.67534 14.5014 1.192 13.3514C0.725338 12.1847 0.492004 10.943 0.492004 9.62637C0.492004 8.29303 0.725338 7.0597 1.192 5.92637C1.67534 4.77637 2.33367 3.77637 3.167 2.92637C4.017 2.0597 5.00034 1.3847 6.117 0.901366C7.23367 0.418033 8.442 0.176367 9.74201 0.176367C11.042 0.176367 12.2503 0.418033 13.367 0.901366C14.4837 1.3847 15.467 2.0597 16.317 2.92637C17.167 3.77637 17.8253 4.77637 18.292 5.92637C18.7753 7.0597 19.017 8.29303 19.017 9.62637C19.017 10.943 18.7753 12.1847 18.292 13.3514C17.8253 14.5014 17.167 15.5097 16.317 16.3764C15.467 17.2264 14.4837 17.893 13.367 18.3764C12.2503 18.8597 11.042 19.1014 9.74201 19.1014ZM9.74201 17.2514C10.792 17.2514 11.7587 17.0597 12.642 16.6764C13.5253 16.2764 14.292 15.7347 14.942 15.0514C15.6087 14.368 16.1253 13.568 16.492 12.6514C16.8587 11.718 17.042 10.7097 17.042 9.62637C17.042 8.54303 16.8587 7.54303 16.492 6.62637C16.1253 5.69303 15.6087 4.8847 14.942 4.20137C14.292 3.50137 13.5253 2.96803 12.642 2.60137C11.7587 2.21803 10.792 2.02637 9.74201 2.02637C8.70867 2.02637 7.75034 2.21803 6.867 2.60137C5.98367 2.9847 5.20867 3.52637 4.542 4.22637C3.87534 4.9097 3.35867 5.7097 2.992 6.62637C2.62534 7.54303 2.442 8.54303 2.442 9.62637C2.442 10.7097 2.62534 11.718 2.992 12.6514C3.35867 13.568 3.87534 14.368 4.542 15.0514C5.20867 15.7347 5.98367 16.2764 6.867 16.6764C7.75034 17.0597 8.70867 17.2514 9.74201 17.2514ZM5.067 9.65137C5.067 8.6847 5.267 7.82637 5.667 7.07637C6.08367 6.32637 6.65034 5.74303 7.36701 5.32637C8.08367 4.9097 8.90034 4.70137 9.817 4.70137C11.067 4.70137 12.1003 5.0347 12.917 5.70137C13.7337 6.35137 14.2087 7.2347 14.342 8.35137H11.992C11.7253 7.30137 11.0253 6.77637 9.892 6.77637C9.15867 6.77637 8.55867 7.04303 8.092 7.57637C7.62534 8.09303 7.392 8.77637 7.392 9.62637C7.392 10.5097 7.60867 11.2097 8.042 11.7264C8.492 12.243 9.08367 12.5014 9.817 12.5014C11.0003 12.5014 11.7337 11.9764 12.017 10.9264H14.342C14.2587 11.643 14.0087 12.2764 13.592 12.8264C13.1753 13.3764 12.642 13.8097 11.992 14.1264C11.3587 14.4264 10.6337 14.5764 9.817 14.5764C8.88367 14.5764 8.05867 14.3764 7.342 13.9764C6.62534 13.5597 6.067 12.9847 5.667 12.2514C5.267 11.5014 5.067 10.6347 5.067 9.65137ZM35.5125 19.0764C33.7292 19.0764 32.1792 18.693 30.8625 17.9264C29.5625 17.143 28.5458 16.0514 27.8125 14.6514C27.0958 13.2347 26.7375 11.568 26.7375 9.65137C26.7375 7.75137 27.1042 6.09303 27.8375 4.67637C28.5875 3.2597 29.6375 2.1597 30.9875 1.37637C32.3375 0.593033 33.8958 0.201366 35.6625 0.201366C37.1125 0.201366 38.4125 0.468033 39.5625 1.00137C40.7125 1.5347 41.6625 2.2847 42.4125 3.25137C43.1625 4.20137 43.6375 5.3347 43.8375 6.65137H40.4625C40.1458 5.5847 39.5542 4.7597 38.6875 4.17637C37.8375 3.57637 36.7958 3.27637 35.5625 3.27637C34.4625 3.27637 33.4958 3.5347 32.6625 4.05137C31.8458 4.56803 31.2125 5.30137 30.7625 6.25137C30.3125 7.20137 30.0875 8.3347 30.0875 9.65137C30.0875 10.918 30.3125 12.0347 30.7625 13.0014C31.2125 13.9514 31.8458 14.693 32.6625 15.2264C33.4958 15.743 34.4625 16.0014 35.5625 16.0014C36.8125 16.0014 37.8792 15.7014 38.7625 15.1014C39.6625 14.5014 40.2625 13.693 40.5625 12.6764H43.8875C43.6542 13.943 43.1458 15.0597 42.3625 16.0264C41.5958 16.993 40.6208 17.743 39.4375 18.2764C38.2708 18.8097 36.9625 19.0764 35.5125 19.0764ZM62.9072 9.62637C62.9072 11.4764 62.5322 13.118 61.7822 14.5514C61.0322 15.968 59.9906 17.0764 58.6572 17.8764C57.3239 18.6764 55.7822 19.0764 54.0322 19.0764C52.2989 19.0764 50.7656 18.6764 49.4322 17.8764C48.0989 17.0764 47.0572 15.968 46.3072 14.5514C45.5739 13.1347 45.2072 11.5014 45.2072 9.65137C45.2072 7.7847 45.5822 6.14303 46.3322 4.72637C47.0822 3.29303 48.1156 2.17637 49.4322 1.37637C50.7656 0.576367 52.3072 0.176367 54.0572 0.176367C55.8072 0.176367 57.3406 0.576367 58.6572 1.37637C59.9906 2.17637 61.0322 3.2847 61.7822 4.70137C62.5322 6.11803 62.9072 7.7597 62.9072 9.62637ZM59.5572 9.62637C59.5572 8.32637 59.3322 7.20137 58.8822 6.25137C58.4322 5.30137 57.7989 4.56803 56.9822 4.05137C56.1656 3.51803 55.1906 3.25137 54.0572 3.25137C52.9406 3.25137 51.9656 3.51803 51.1322 4.05137C50.3156 4.56803 49.6822 5.30137 49.2322 6.25137C48.7822 7.20137 48.5572 8.32637 48.5572 9.62637C48.5572 10.9264 48.7822 12.0597 49.2322 13.0264C49.6822 13.9764 50.3156 14.7097 51.1322 15.2264C51.9656 15.743 52.9406 16.0014 54.0572 16.0014C55.1906 16.0014 56.1656 15.743 56.9822 15.2264C57.7989 14.693 58.4322 13.9514 58.8822 13.0014C59.3322 12.0347 59.5572 10.9097 59.5572 9.62637ZM68.6106 0.501367V18.7764H65.4106V0.501367H68.6106ZM72.6356 12.4764H67.8356V9.62637H71.9606C73.0606 9.62637 73.8939 9.35137 74.4606 8.80137C75.0439 8.2347 75.3356 7.45137 75.3356 6.45137C75.3356 5.45137 75.0439 4.6847 74.4606 4.15137C73.8939 3.61803 73.0772 3.35137 72.0106 3.35137H67.5356V0.501367H72.6356C73.8689 0.501367 74.9356 0.751367 75.8356 1.25137C76.7356 1.75137 77.4356 2.45137 77.9356 3.35137C78.4356 4.2347 78.6856 5.27637 78.6856 6.47637C78.6856 7.64303 78.4356 8.6847 77.9356 9.60137C77.4356 10.5014 76.7356 11.2097 75.8356 11.7264C74.9356 12.2264 73.8689 12.4764 72.6356 12.4764ZM85.2774 11.5764L79.1024 0.501367H82.6774L86.2774 7.15137C86.4107 7.40137 86.5274 7.6347 86.6274 7.85137C86.7274 8.06803 86.8274 8.2847 86.9274 8.50137C87.0107 8.35137 87.0774 8.2097 87.1274 8.07637C87.1774 7.94303 87.2357 7.8097 87.3024 7.67637C87.3857 7.52637 87.4774 7.35137 87.5774 7.15137L91.1524 0.501367H94.6274L88.4774 11.5764V18.7764H85.2774V11.5764Z"
+                  fill="currentColor"></path>
+              </g>
+              <defs>
+                <filter id="filter0_b_1136_3749" x="-3.508" y="-3.82324" width="102.135" height="26.9248"
+                  filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                  <feflood flood-opacity="0" result="BackgroundImageFix"></feflood>
+                  <fegaussianblur in="BackgroundImageFix" stdDeviation="2"></fegaussianblur>
+                  <fecomposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_1136_3749"></fecomposite>
+                  <feblend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_1136_3749" result="shape">
+                  </feblend>
+                </filter>
+              </defs>
+            </svg>
+          </div>
+          <div class="display_inline">
+            <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="20" viewBox="0 0 95 20" fill="none">
+              <g filter="url(#filter0_b_1136_3749)">
+                <path
+                  d="M9.74201 19.1014C8.442 19.1014 7.23367 18.8597 6.117 18.3764C5.00034 17.893 4.017 17.2264 3.167 16.3764C2.33367 15.5097 1.67534 14.5014 1.192 13.3514C0.725338 12.1847 0.492004 10.943 0.492004 9.62637C0.492004 8.29303 0.725338 7.0597 1.192 5.92637C1.67534 4.77637 2.33367 3.77637 3.167 2.92637C4.017 2.0597 5.00034 1.3847 6.117 0.901366C7.23367 0.418033 8.442 0.176367 9.74201 0.176367C11.042 0.176367 12.2503 0.418033 13.367 0.901366C14.4837 1.3847 15.467 2.0597 16.317 2.92637C17.167 3.77637 17.8253 4.77637 18.292 5.92637C18.7753 7.0597 19.017 8.29303 19.017 9.62637C19.017 10.943 18.7753 12.1847 18.292 13.3514C17.8253 14.5014 17.167 15.5097 16.317 16.3764C15.467 17.2264 14.4837 17.893 13.367 18.3764C12.2503 18.8597 11.042 19.1014 9.74201 19.1014ZM9.74201 17.2514C10.792 17.2514 11.7587 17.0597 12.642 16.6764C13.5253 16.2764 14.292 15.7347 14.942 15.0514C15.6087 14.368 16.1253 13.568 16.492 12.6514C16.8587 11.718 17.042 10.7097 17.042 9.62637C17.042 8.54303 16.8587 7.54303 16.492 6.62637C16.1253 5.69303 15.6087 4.8847 14.942 4.20137C14.292 3.50137 13.5253 2.96803 12.642 2.60137C11.7587 2.21803 10.792 2.02637 9.74201 2.02637C8.70867 2.02637 7.75034 2.21803 6.867 2.60137C5.98367 2.9847 5.20867 3.52637 4.542 4.22637C3.87534 4.9097 3.35867 5.7097 2.992 6.62637C2.62534 7.54303 2.442 8.54303 2.442 9.62637C2.442 10.7097 2.62534 11.718 2.992 12.6514C3.35867 13.568 3.87534 14.368 4.542 15.0514C5.20867 15.7347 5.98367 16.2764 6.867 16.6764C7.75034 17.0597 8.70867 17.2514 9.74201 17.2514ZM5.067 9.65137C5.067 8.6847 5.267 7.82637 5.667 7.07637C6.08367 6.32637 6.65034 5.74303 7.36701 5.32637C8.08367 4.9097 8.90034 4.70137 9.817 4.70137C11.067 4.70137 12.1003 5.0347 12.917 5.70137C13.7337 6.35137 14.2087 7.2347 14.342 8.35137H11.992C11.7253 7.30137 11.0253 6.77637 9.892 6.77637C9.15867 6.77637 8.55867 7.04303 8.092 7.57637C7.62534 8.09303 7.392 8.77637 7.392 9.62637C7.392 10.5097 7.60867 11.2097 8.042 11.7264C8.492 12.243 9.08367 12.5014 9.817 12.5014C11.0003 12.5014 11.7337 11.9764 12.017 10.9264H14.342C14.2587 11.643 14.0087 12.2764 13.592 12.8264C13.1753 13.3764 12.642 13.8097 11.992 14.1264C11.3587 14.4264 10.6337 14.5764 9.817 14.5764C8.88367 14.5764 8.05867 14.3764 7.342 13.9764C6.62534 13.5597 6.067 12.9847 5.667 12.2514C5.267 11.5014 5.067 10.6347 5.067 9.65137ZM35.5125 19.0764C33.7292 19.0764 32.1792 18.693 30.8625 17.9264C29.5625 17.143 28.5458 16.0514 27.8125 14.6514C27.0958 13.2347 26.7375 11.568 26.7375 9.65137C26.7375 7.75137 27.1042 6.09303 27.8375 4.67637C28.5875 3.2597 29.6375 2.1597 30.9875 1.37637C32.3375 0.593033 33.8958 0.201366 35.6625 0.201366C37.1125 0.201366 38.4125 0.468033 39.5625 1.00137C40.7125 1.5347 41.6625 2.2847 42.4125 3.25137C43.1625 4.20137 43.6375 5.3347 43.8375 6.65137H40.4625C40.1458 5.5847 39.5542 4.7597 38.6875 4.17637C37.8375 3.57637 36.7958 3.27637 35.5625 3.27637C34.4625 3.27637 33.4958 3.5347 32.6625 4.05137C31.8458 4.56803 31.2125 5.30137 30.7625 6.25137C30.3125 7.20137 30.0875 8.3347 30.0875 9.65137C30.0875 10.918 30.3125 12.0347 30.7625 13.0014C31.2125 13.9514 31.8458 14.693 32.6625 15.2264C33.4958 15.743 34.4625 16.0014 35.5625 16.0014C36.8125 16.0014 37.8792 15.7014 38.7625 15.1014C39.6625 14.5014 40.2625 13.693 40.5625 12.6764H43.8875C43.6542 13.943 43.1458 15.0597 42.3625 16.0264C41.5958 16.993 40.6208 17.743 39.4375 18.2764C38.2708 18.8097 36.9625 19.0764 35.5125 19.0764ZM62.9072 9.62637C62.9072 11.4764 62.5322 13.118 61.7822 14.5514C61.0322 15.968 59.9906 17.0764 58.6572 17.8764C57.3239 18.6764 55.7822 19.0764 54.0322 19.0764C52.2989 19.0764 50.7656 18.6764 49.4322 17.8764C48.0989 17.0764 47.0572 15.968 46.3072 14.5514C45.5739 13.1347 45.2072 11.5014 45.2072 9.65137C45.2072 7.7847 45.5822 6.14303 46.3322 4.72637C47.0822 3.29303 48.1156 2.17637 49.4322 1.37637C50.7656 0.576367 52.3072 0.176367 54.0572 0.176367C55.8072 0.176367 57.3406 0.576367 58.6572 1.37637C59.9906 2.17637 61.0322 3.2847 61.7822 4.70137C62.5322 6.11803 62.9072 7.7597 62.9072 9.62637ZM59.5572 9.62637C59.5572 8.32637 59.3322 7.20137 58.8822 6.25137C58.4322 5.30137 57.7989 4.56803 56.9822 4.05137C56.1656 3.51803 55.1906 3.25137 54.0572 3.25137C52.9406 3.25137 51.9656 3.51803 51.1322 4.05137C50.3156 4.56803 49.6822 5.30137 49.2322 6.25137C48.7822 7.20137 48.5572 8.32637 48.5572 9.62637C48.5572 10.9264 48.7822 12.0597 49.2322 13.0264C49.6822 13.9764 50.3156 14.7097 51.1322 15.2264C51.9656 15.743 52.9406 16.0014 54.0572 16.0014C55.1906 16.0014 56.1656 15.743 56.9822 15.2264C57.7989 14.693 58.4322 13.9514 58.8822 13.0014C59.3322 12.0347 59.5572 10.9097 59.5572 9.62637ZM68.6106 0.501367V18.7764H65.4106V0.501367H68.6106ZM72.6356 12.4764H67.8356V9.62637H71.9606C73.0606 9.62637 73.8939 9.35137 74.4606 8.80137C75.0439 8.2347 75.3356 7.45137 75.3356 6.45137C75.3356 5.45137 75.0439 4.6847 74.4606 4.15137C73.8939 3.61803 73.0772 3.35137 72.0106 3.35137H67.5356V0.501367H72.6356C73.8689 0.501367 74.9356 0.751367 75.8356 1.25137C76.7356 1.75137 77.4356 2.45137 77.9356 3.35137C78.4356 4.2347 78.6856 5.27637 78.6856 6.47637C78.6856 7.64303 78.4356 8.6847 77.9356 9.60137C77.4356 10.5014 76.7356 11.2097 75.8356 11.7264C74.9356 12.2264 73.8689 12.4764 72.6356 12.4764ZM85.2774 11.5764L79.1024 0.501367H82.6774L86.2774 7.15137C86.4107 7.40137 86.5274 7.6347 86.6274 7.85137C86.7274 8.06803 86.8274 8.2847 86.9274 8.50137C87.0107 8.35137 87.0774 8.2097 87.1274 8.07637C87.1774 7.94303 87.2357 7.8097 87.3024 7.67637C87.3857 7.52637 87.4774 7.35137 87.5774 7.15137L91.1524 0.501367H94.6274L88.4774 11.5764V18.7764H85.2774V11.5764Z"
+                  fill="currentColor"></path>
+              </g>
+              <defs>
+                <filter id="filter0_b_1136_3749" x="-3.508" y="-3.82324" width="102.135" height="26.9248"
+                  filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                  <feflood flood-opacity="0" result="BackgroundImageFix"></feflood>
+                  <fegaussianblur in="BackgroundImageFix" stdDeviation="2"></fegaussianblur>
+                  <fecomposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_1136_3749"></fecomposite>
+                  <feblend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_1136_3749" result="shape">
+                  </feblend>
+                </filter>
+              </defs>
+            </svg>
+          </div>
+          <div class="display_inline">
+            <svg xmlns="http://www.w3.org/2000/svg" width="100$" height="25" viewBox="0 0 167 25" fill="none">
+              <g filter="url(#filter0_b_1136_3735)">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M22.8769 9.76652L12.4794 0.968582C12.3349 0.846364 12.1519 0.779297 11.9627 0.779297C11.7735 0.779297 11.5904 0.846364 11.446 0.968582L1.04844 9.76652C0.959651 9.84166 0.888321 9.93526 0.839421 10.0408C0.790521 10.1463 0.765228 10.2613 0.765305 10.3776V23.9744C0.765305 24.1865 0.849571 24.3899 0.999564 24.5399C1.14956 24.6899 1.35299 24.7742 1.56512 24.7742H22.3602C22.5724 24.7742 22.7758 24.6899 22.9258 24.5399C23.0758 24.3899 23.1601 24.1865 23.1601 23.9744V10.3776C23.1601 10.2613 23.1348 10.1463 23.0859 10.0408C23.037 9.93526 22.9657 9.84166 22.8769 9.76652ZM12.7626 8.77802H11.163V11.1775H12.7626V8.77802ZM7.96388 8.77802H9.56351V11.1775H7.96388V8.77802ZM15.9621 8.77802H14.3625V11.1775H15.9621V8.77802ZM7.16414 12.7771H18.3615C18.8414 12.7771 19.1613 13.097 19.1613 13.5769V15.1765C19.1613 16.5362 18.1216 17.576 16.7619 17.576V19.1756C16.7619 20.5353 15.7221 21.575 14.3624 21.575H8.76376C7.40408 21.575 6.36432 20.5353 6.36432 19.1756V13.5769C6.36432 13.097 6.68425 12.7771 7.16414 12.7771ZM16.7619 15.9763C17.2418 15.9763 17.5617 15.6564 17.5617 15.1765V14.3767H16.7619V15.9763Z"
+                  fill="currentColor"></path>
+                <path
+                  d="M36.7809 22.0163C35.5172 22.0163 34.3734 21.7604 33.3497 21.2485C32.3259 20.7206 31.5101 19.9448 30.9022 18.921C30.3104 17.8973 30.0144 16.6176 30.0144 15.0819C30.0304 13.5783 30.3344 12.2986 30.9262 11.2428C31.5181 10.1871 32.3259 9.38727 33.3497 8.8434C34.3734 8.29953 35.5411 8.02759 36.8528 8.02759C38.1005 8.02759 39.1643 8.25154 40.0441 8.69943C40.9239 9.14733 41.6277 9.75519 42.1556 10.523C42.6995 11.2908 43.0514 12.1546 43.2113 13.1144H40.6919C40.58 12.4106 40.316 11.8587 39.9001 11.4588C39.5002 11.0429 39.0283 10.755 38.4845 10.595C37.9406 10.419 37.3967 10.3311 36.8528 10.3311C35.4292 10.3311 34.3334 10.731 33.5656 11.5308C32.8138 12.3306 32.4379 13.4583 32.4379 14.914C32.4379 16.4656 32.8058 17.6573 33.5416 18.4891C34.2934 19.3209 35.3812 19.7368 36.8048 19.7368C37.3967 19.7368 37.9726 19.6489 38.5324 19.4729C39.0923 19.281 39.5722 18.977 39.9721 18.5611C40.372 18.1292 40.628 17.5534 40.7399 16.8335H43.2833C43.1074 17.8253 42.7475 18.7131 42.2036 19.4969C41.6757 20.2647 40.9559 20.8806 40.0441 21.3445C39.1483 21.7924 38.0606 22.0163 36.7809 22.0163ZM51.6229 22.1123C49.4474 22.1123 47.7838 21.4804 46.632 20.2167C45.4803 18.937 44.9044 17.2174 44.9044 15.0579C44.9044 13.6343 45.1524 12.4026 45.6483 11.3628C46.1442 10.3071 46.888 9.49125 47.8798 8.91538C48.8875 8.32352 50.1352 8.02759 51.6229 8.02759C53.8304 8.02759 55.502 8.66744 56.6377 9.94714C57.7734 11.2108 58.3413 12.9144 58.3413 15.0579C58.3413 16.4496 58.0854 17.6813 57.5735 18.7531C57.0616 19.8088 56.3098 20.6326 55.318 21.2245C54.3262 21.8164 53.0945 22.1123 51.6229 22.1123ZM51.5989 19.7608C53.0385 19.7608 54.1183 19.3129 54.8381 18.4172C55.5739 17.5214 55.9419 16.4016 55.9419 15.0579C55.9419 14.1462 55.7819 13.3383 55.462 12.6345C55.142 11.9147 54.6622 11.3548 54.0223 10.9549C53.3825 10.539 52.5746 10.3311 51.5989 10.3311C50.1912 10.3311 49.1195 10.763 48.3836 11.6267C47.6478 12.4905 47.2799 13.6343 47.2799 15.0579C47.2799 15.9377 47.4319 16.7375 47.7358 17.4574C48.0557 18.1612 48.5356 18.7211 49.1754 19.137C49.8153 19.5529 50.6231 19.7608 51.5989 19.7608ZM63.6034 21.7764L61.2039 21.7764V8.26754L70.8257 8.26754V10.379L63.6034 10.379V13.6903L69.1221 13.6903V15.6818L63.6034 15.6818V21.7764ZM75.6118 21.7764H73.2124V8.26754L82.8341 8.26754V10.379L75.6118 10.379V13.6903L81.1305 13.6903V15.6818L75.6118 15.6818V21.7764ZM87.6609 19.8088H95.1232V21.7764H85.2375V8.26754L94.8832 8.26754V10.379L87.6609 10.379V13.9302L93.2036 13.9302V15.9457L87.6609 15.9457V19.8088ZM100.161 19.8088L107.624 19.8088V21.7764L97.738 21.7764V8.26754L107.384 8.26754V10.379L100.161 10.379V13.9302L105.704 13.9302V15.9457L100.161 15.9457V19.8088ZM112.83 21.7764H110.358V8.26754H112.83V13.9542H119.236V8.26754H121.684V21.7764H119.236V15.8498H112.83V21.7764ZM124.009 21.7764L128.328 8.26754L132.335 8.26754L136.774 21.7764H134.158L133.007 17.9613L127.752 17.9613L126.6 21.7764H124.009ZM130.367 9.29929L128.328 16.0657H132.431L130.367 9.29929ZM144.774 22.1123C142.854 22.1123 141.39 21.5844 140.383 20.5287C139.391 19.4569 138.895 17.9533 138.895 16.0177V8.26754H141.51V15.9937C141.51 16.9855 141.67 17.7533 141.99 18.2972C142.31 18.8411 142.718 19.225 143.214 19.4489C143.71 19.6729 144.23 19.7848 144.774 19.7848C145.381 19.7848 145.933 19.6809 146.429 19.4729C146.925 19.249 147.317 18.865 147.605 18.3212C147.909 17.7773 148.061 17.0015 148.061 15.9937V8.26754L150.652 8.26754V16.0177C150.652 17.9853 150.156 19.4969 149.164 20.5527C148.189 21.5924 146.725 22.1123 144.774 22.1123ZM158.996 22.0403C158.26 22.0403 157.532 21.9523 156.812 21.7764C156.108 21.6004 155.468 21.3285 154.893 20.9606C154.317 20.5926 153.861 20.1128 153.525 19.5209C153.189 18.913 153.013 18.1852 152.997 17.3374H155.468C155.468 17.4174 155.5 17.5933 155.564 17.8653C155.628 18.1212 155.772 18.4012 155.996 18.7051C156.236 19.009 156.604 19.273 157.1 19.4969C157.612 19.7208 158.3 19.8328 159.164 19.8328C160.107 19.8328 160.803 19.6569 161.251 19.3049C161.715 18.953 161.947 18.5771 161.947 18.1772C161.947 17.7293 161.787 17.3774 161.467 17.1215C161.163 16.8495 160.747 16.6336 160.219 16.4736C159.707 16.2977 159.14 16.1377 158.516 15.9937C157.908 15.8498 157.292 15.6898 156.668 15.5138C156.06 15.3219 155.5 15.0739 154.989 14.77C154.493 14.4501 154.101 14.0422 153.813 13.5463C153.525 13.0504 153.397 12.4186 153.429 11.6507C153.509 10.515 154.053 9.62722 155.061 8.98737C156.068 8.34752 157.404 8.02759 159.068 8.02759C160.027 8.02759 160.915 8.20355 161.731 8.55547C162.563 8.89139 163.227 9.40327 163.723 10.0911C164.234 10.763 164.49 11.6267 164.49 12.6825H162.115C162.115 12.1866 162.003 11.7867 161.779 11.4828C161.555 11.1629 161.267 10.9229 160.915 10.763C160.579 10.587 160.219 10.475 159.835 10.427C159.452 10.363 159.108 10.3311 158.804 10.3311C158.004 10.3311 157.34 10.467 156.812 10.739C156.3 11.0109 156.044 11.4108 156.044 11.9387C156.028 12.3866 156.18 12.7465 156.5 13.0184C156.82 13.2904 157.244 13.5063 157.772 13.6663C158.3 13.8262 158.876 13.9702 159.5 14.0982C160.123 14.2261 160.747 14.3861 161.371 14.5781C161.995 14.754 162.563 14.994 163.075 15.2979C163.587 15.5858 163.986 15.9857 164.274 16.4976C164.562 16.9935 164.682 17.6413 164.634 18.4411C164.57 19.5769 164.018 20.4647 162.979 21.1045C161.939 21.7284 160.611 22.0403 158.996 22.0403Z"
+                  fill="currentColor"></path>
+              </g>
+              <defs>
+                <filter id="filter0_b_1136_3735" x="-3.2347" y="-3.2207" width="173.793" height="31.9951"
+                  filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                  <feflood flood-opacity="0" result="BackgroundImageFix"></feflood>
+                  <fegaussianblur in="BackgroundImageFix" stdDeviation="2"></fegaussianblur>
+                  <fecomposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_1136_3735"></fecomposite>
+                  <feblend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_1136_3735" result="shape">
+                  </feblend>
+                </filter>
+              </defs>
+            </svg>
+          </div>
+          <div class="display_inline">
+            <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="17" viewBox="0 0 104 17" fill="none">
+              <g filter="url(#filter0_b_1136_3748)">
+                <path
+                  d="M0.164005 0.568366H11.472V2.94437H2.914V7.05837H10.834V9.30237H2.914V13.9004H11.626V16.2764H0.164005V0.568366ZM24.1854 5.56237C24.0681 5.1077 23.9068 4.6897 23.7014 4.30837C23.4961 3.92703 23.2321 3.59703 22.9094 3.31837C22.5868 3.0397 22.2054 2.82703 21.7654 2.68037C21.3401 2.51903 20.8414 2.43837 20.2694 2.43837C19.4334 2.43837 18.7074 2.60703 18.0914 2.94437C17.4901 3.2817 16.9988 3.73637 16.6174 4.30837C16.2361 4.8657 15.9501 5.5037 15.7594 6.22237C15.5834 6.94103 15.4954 7.67437 15.4954 8.42237C15.4954 9.17037 15.5834 9.9037 15.7594 10.6224C15.9501 11.341 16.2361 11.9864 16.6174 12.5584C16.9988 13.1157 17.4901 13.563 18.0914 13.9004C18.7074 14.2377 19.4334 14.4064 20.2694 14.4064C20.8854 14.4064 21.4281 14.3037 21.8974 14.0984C22.3668 13.8784 22.7701 13.585 23.1074 13.2184C23.4448 12.837 23.7088 12.397 23.8994 11.8984C24.0901 11.3997 24.2148 10.8644 24.2734 10.2924H26.9574C26.8988 11.231 26.6934 12.089 26.3414 12.8664C26.0041 13.6437 25.5421 14.3184 24.9554 14.8904C24.3688 15.4477 23.6794 15.8804 22.8874 16.1884C22.0954 16.4964 21.2228 16.6504 20.2694 16.6504C19.0961 16.6504 18.0401 16.4377 17.1014 16.0124C16.1774 15.5724 15.3928 14.9784 14.7474 14.2304C14.1021 13.4824 13.6034 12.6097 13.2514 11.6124C12.9141 10.615 12.7454 9.5517 12.7454 8.42237C12.7454 7.3077 12.9141 6.2517 13.2514 5.25437C13.6034 4.25703 14.1021 3.38437 14.7474 2.63637C15.3928 1.88837 16.1774 1.29437 17.1014 0.854366C18.0401 0.414367 19.0961 0.194367 20.2694 0.194367C21.1494 0.194367 21.9781 0.319033 22.7554 0.568366C23.5328 0.803033 24.2148 1.15503 24.8014 1.62437C25.4028 2.07903 25.8868 2.63637 26.2534 3.29637C26.6201 3.95637 26.8474 4.7117 26.9354 5.56237H24.1854ZM28.9524 0.568366H31.7024V6.81637H38.8524V0.568366H41.6024V16.2764H38.8524V9.19237H31.7024V16.2764H28.9524V0.568366ZM51.1433 2.43837C50.3073 2.43837 49.5813 2.60703 48.9653 2.94437C48.364 3.2817 47.8727 3.73637 47.4913 4.30837C47.11 4.8657 46.824 5.5037 46.6333 6.22237C46.4573 6.94103 46.3693 7.67437 46.3693 8.42237C46.3693 9.17037 46.4573 9.9037 46.6333 10.6224C46.824 11.341 47.11 11.9864 47.4913 12.5584C47.8727 13.1157 48.364 13.563 48.9653 13.9004C49.5813 14.2377 50.3073 14.4064 51.1433 14.4064C51.9793 14.4064 52.698 14.2377 53.2993 13.9004C53.9153 13.563 54.414 13.1157 54.7953 12.5584C55.1767 11.9864 55.4553 11.341 55.6313 10.6224C55.822 9.9037 55.9173 9.17037 55.9173 8.42237C55.9173 7.67437 55.822 6.94103 55.6313 6.22237C55.4553 5.5037 55.1767 4.8657 54.7953 4.30837C54.414 3.73637 53.9153 3.2817 53.2993 2.94437C52.698 2.60703 51.9793 2.43837 51.1433 2.43837ZM51.1433 0.194367C52.3167 0.194367 53.3653 0.414367 54.2893 0.854366C55.228 1.29437 56.02 1.88837 56.6653 2.63637C57.3107 3.38437 57.802 4.25703 58.1393 5.25437C58.4913 6.2517 58.6673 7.3077 58.6673 8.42237C58.6673 9.5517 58.4913 10.615 58.1393 11.6124C57.802 12.6097 57.3107 13.4824 56.6653 14.2304C56.02 14.9784 55.228 15.5724 54.2893 16.0124C53.3653 16.4377 52.3167 16.6504 51.1433 16.6504C49.97 16.6504 48.914 16.4377 47.9753 16.0124C47.0513 15.5724 46.2667 14.9784 45.6213 14.2304C44.976 13.4824 44.4773 12.6097 44.1253 11.6124C43.788 10.615 43.6193 9.5517 43.6193 8.42237C43.6193 7.3077 43.788 6.2517 44.1253 5.25437C44.4773 4.25703 44.976 3.38437 45.6213 2.63637C46.2667 1.88837 47.0513 1.29437 47.9753 0.854366C48.914 0.414367 49.97 0.194367 51.1433 0.194367ZM60.7302 0.568366H72.0382V2.94437H63.4802V7.05837H71.4002V9.30237H63.4802V13.9004H72.1922V16.2764H60.7302V0.568366ZM75.9516 11.0404C75.9516 11.6417 76.0543 12.155 76.2596 12.5804C76.4649 13.0057 76.7509 13.3577 77.1176 13.6364C77.4843 13.9004 77.9023 14.0984 78.3716 14.2304C78.8556 14.3477 79.3763 14.4064 79.9336 14.4064C80.5349 14.4064 81.0483 14.3404 81.4736 14.2084C81.8989 14.0617 82.2436 13.8784 82.5076 13.6584C82.7716 13.4384 82.9623 13.189 83.0796 12.9104C83.1969 12.617 83.2556 12.3237 83.2556 12.0304C83.2556 11.429 83.1163 10.989 82.8376 10.7104C82.5736 10.417 82.2803 10.2117 81.9576 10.0944C81.4003 9.88903 80.7476 9.69837 79.9996 9.52237C79.2663 9.3317 78.3569 9.0897 77.2716 8.79637C76.5969 8.62037 76.0323 8.39303 75.5776 8.11437C75.1376 7.82103 74.7856 7.49837 74.5216 7.14637C74.2576 6.79437 74.0669 6.42037 73.9496 6.02437C73.8469 5.62837 73.7956 5.22503 73.7956 4.81437C73.7956 4.02237 73.9569 3.34037 74.2796 2.76837C74.6169 2.1817 75.0569 1.6977 75.5996 1.31637C76.1423 0.935033 76.7583 0.656366 77.4476 0.480366C78.1369 0.2897 78.8336 0.194367 79.5376 0.194367C80.3589 0.194367 81.1289 0.304367 81.8476 0.524367C82.5809 0.7297 83.2189 1.04503 83.7616 1.47037C84.3189 1.8957 84.7589 2.4237 85.0816 3.05437C85.4043 3.67037 85.5656 4.38903 85.5656 5.21037H82.8156C82.7423 4.19837 82.3976 3.48703 81.7816 3.07637C81.1656 2.65103 80.3809 2.43837 79.4276 2.43837C79.1049 2.43837 78.7749 2.47503 78.4376 2.54837C78.1003 2.60703 77.7923 2.71703 77.5136 2.87837C77.2349 3.02503 77.0003 3.23037 76.8096 3.49437C76.6336 3.75837 76.5456 4.08837 76.5456 4.48437C76.5456 5.0417 76.7143 5.4817 77.0516 5.80437C77.4036 6.11237 77.8583 6.34703 78.4156 6.50837C78.4743 6.52303 78.7016 6.58903 79.0976 6.70637C79.5083 6.80903 79.9629 6.92637 80.4616 7.05837C80.9603 7.19037 81.4443 7.32237 81.9136 7.45437C82.3976 7.5717 82.7423 7.6597 82.9476 7.71837C83.4609 7.8797 83.9083 8.0997 84.2896 8.37837C84.6709 8.65703 84.9863 8.9797 85.2356 9.34637C85.4996 9.69837 85.6903 10.0797 85.8076 10.4904C85.9396 10.901 86.0056 11.3117 86.0056 11.7224C86.0056 12.6024 85.8223 13.3577 85.4556 13.9884C85.1036 14.6044 84.6343 15.1104 84.0476 15.5064C83.4609 15.9024 82.7936 16.1884 82.0456 16.3644C81.2976 16.555 80.5349 16.6504 79.7576 16.6504C78.8629 16.6504 78.0196 16.5404 77.2276 16.3204C76.4356 16.1004 75.7463 15.763 75.1596 15.3084C74.5729 14.8537 74.1036 14.2744 73.7516 13.5704C73.3996 12.8517 73.2163 12.0084 73.2016 11.0404H75.9516ZM101.415 8.42237C101.415 7.42503 101.254 6.50837 100.931 5.67237C100.609 4.83637 100.161 4.1177 99.5892 3.51637C99.0172 2.91503 98.3499 2.45303 97.5872 2.13037C96.8246 1.79303 96.0032 1.62437 95.1232 1.62437C94.2286 1.62437 93.3926 1.79303 92.6152 2.13037C91.8526 2.45303 91.1852 2.91503 90.6132 3.51637C90.0412 4.1177 89.5939 4.83637 89.2712 5.67237C88.9486 6.50837 88.7872 7.42503 88.7872 8.42237C88.7872 9.36103 88.9339 10.241 89.2272 11.0624C89.5206 11.8837 89.9386 12.6024 90.4812 13.2184C91.0386 13.8344 91.7059 14.3257 92.4832 14.6924C93.2606 15.0444 94.1406 15.2204 95.1232 15.2204C96.0032 15.2204 96.8246 15.059 97.5872 14.7364C98.3499 14.399 99.0172 13.9297 99.5892 13.3284C100.161 12.727 100.609 12.0157 100.931 11.1944C101.254 10.3584 101.415 9.43437 101.415 8.42237ZM103.175 8.42237C103.175 9.65437 102.955 10.7764 102.515 11.7884C102.09 12.8004 101.503 13.6657 100.755 14.3844C100.022 15.103 99.1639 15.6604 98.1812 16.0564C97.2132 16.4524 96.1939 16.6504 95.1232 16.6504C93.9352 16.6504 92.8426 16.445 91.8452 16.0344C90.8626 15.609 90.0119 15.0297 89.2932 14.2964C88.5892 13.563 88.0319 12.6977 87.6212 11.7004C87.2252 10.6884 87.0272 9.5957 87.0272 8.42237C87.0272 7.19037 87.2399 6.06837 87.6652 5.05637C88.1052 4.04437 88.6919 3.17903 89.4252 2.46037C90.1732 1.7417 91.0386 1.18437 92.0212 0.788366C93.0039 0.392367 94.0379 0.194367 95.1232 0.194367C96.1939 0.194367 97.2132 0.392367 98.1812 0.788366C99.1639 1.18437 100.022 1.7417 100.755 2.46037C101.503 3.17903 102.09 4.04437 102.515 5.05637C102.955 6.06837 103.175 7.19037 103.175 8.42237ZM95.1672 7.96037C95.4459 7.96037 95.7099 7.95303 95.9592 7.93837C96.2232 7.90903 96.4506 7.84303 96.6412 7.74037C96.8319 7.6377 96.9859 7.49837 97.1032 7.32237C97.2206 7.1317 97.2792 6.8677 97.2792 6.53037C97.2792 6.2517 97.2132 6.0317 97.0812 5.87037C96.9639 5.70903 96.8099 5.58437 96.6192 5.49637C96.4286 5.40837 96.2159 5.35703 95.9812 5.34237C95.7466 5.31303 95.5192 5.29837 95.2992 5.29837H93.4952V7.96037H95.1672ZM93.4952 13.1304H91.9992V4.02237H95.4532C96.5532 4.02237 97.3819 4.2277 97.9392 4.63837C98.4966 5.04903 98.7752 5.71637 98.7752 6.64037C98.7752 7.4617 98.5479 8.06303 98.0932 8.44437C97.6386 8.8257 97.0739 9.05303 96.3992 9.12637L98.9512 13.1304H97.2572L94.9032 9.23637H93.4952V13.1304Z"
+                  fill="currentColor"></path>
+              </g>
+              <defs>
+                <filter id="filter0_b_1136_3748" x="-3.836" y="-3.80566" width="111.011" height="24.4561"
+                  filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                  <feflood flood-opacity="0" result="BackgroundImageFix"></feflood>
+                  <fegaussianblur in="BackgroundImageFix" stdDeviation="2"></fegaussianblur>
+                  <fecomposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_1136_3748"></fecomposite>
+                  <feblend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_1136_3748" result="shape">
+                  </feblend>
+                </filter>
+              </defs>
+            </svg>
+          </div>
+          <div class="display_inline">
+            <svg xmlns="http://www.w3.org/2000/svg" width="100$" height="25" viewBox="0 0 167 25" fill="none">
+              <g filter="url(#filter0_b_1136_3735)">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M22.8769 9.76652L12.4794 0.968582C12.3349 0.846364 12.1519 0.779297 11.9627 0.779297C11.7735 0.779297 11.5904 0.846364 11.446 0.968582L1.04844 9.76652C0.959651 9.84166 0.888321 9.93526 0.839421 10.0408C0.790521 10.1463 0.765228 10.2613 0.765305 10.3776V23.9744C0.765305 24.1865 0.849571 24.3899 0.999564 24.5399C1.14956 24.6899 1.35299 24.7742 1.56512 24.7742H22.3602C22.5724 24.7742 22.7758 24.6899 22.9258 24.5399C23.0758 24.3899 23.1601 24.1865 23.1601 23.9744V10.3776C23.1601 10.2613 23.1348 10.1463 23.0859 10.0408C23.037 9.93526 22.9657 9.84166 22.8769 9.76652ZM12.7626 8.77802H11.163V11.1775H12.7626V8.77802ZM7.96388 8.77802H9.56351V11.1775H7.96388V8.77802ZM15.9621 8.77802H14.3625V11.1775H15.9621V8.77802ZM7.16414 12.7771H18.3615C18.8414 12.7771 19.1613 13.097 19.1613 13.5769V15.1765C19.1613 16.5362 18.1216 17.576 16.7619 17.576V19.1756C16.7619 20.5353 15.7221 21.575 14.3624 21.575H8.76376C7.40408 21.575 6.36432 20.5353 6.36432 19.1756V13.5769C6.36432 13.097 6.68425 12.7771 7.16414 12.7771ZM16.7619 15.9763C17.2418 15.9763 17.5617 15.6564 17.5617 15.1765V14.3767H16.7619V15.9763Z"
+                  fill="currentColor"></path>
+                <path
+                  d="M36.7809 22.0163C35.5172 22.0163 34.3734 21.7604 33.3497 21.2485C32.3259 20.7206 31.5101 19.9448 30.9022 18.921C30.3104 17.8973 30.0144 16.6176 30.0144 15.0819C30.0304 13.5783 30.3344 12.2986 30.9262 11.2428C31.5181 10.1871 32.3259 9.38727 33.3497 8.8434C34.3734 8.29953 35.5411 8.02759 36.8528 8.02759C38.1005 8.02759 39.1643 8.25154 40.0441 8.69943C40.9239 9.14733 41.6277 9.75519 42.1556 10.523C42.6995 11.2908 43.0514 12.1546 43.2113 13.1144H40.6919C40.58 12.4106 40.316 11.8587 39.9001 11.4588C39.5002 11.0429 39.0283 10.755 38.4845 10.595C37.9406 10.419 37.3967 10.3311 36.8528 10.3311C35.4292 10.3311 34.3334 10.731 33.5656 11.5308C32.8138 12.3306 32.4379 13.4583 32.4379 14.914C32.4379 16.4656 32.8058 17.6573 33.5416 18.4891C34.2934 19.3209 35.3812 19.7368 36.8048 19.7368C37.3967 19.7368 37.9726 19.6489 38.5324 19.4729C39.0923 19.281 39.5722 18.977 39.9721 18.5611C40.372 18.1292 40.628 17.5534 40.7399 16.8335H43.2833C43.1074 17.8253 42.7475 18.7131 42.2036 19.4969C41.6757 20.2647 40.9559 20.8806 40.0441 21.3445C39.1483 21.7924 38.0606 22.0163 36.7809 22.0163ZM51.6229 22.1123C49.4474 22.1123 47.7838 21.4804 46.632 20.2167C45.4803 18.937 44.9044 17.2174 44.9044 15.0579C44.9044 13.6343 45.1524 12.4026 45.6483 11.3628C46.1442 10.3071 46.888 9.49125 47.8798 8.91538C48.8875 8.32352 50.1352 8.02759 51.6229 8.02759C53.8304 8.02759 55.502 8.66744 56.6377 9.94714C57.7734 11.2108 58.3413 12.9144 58.3413 15.0579C58.3413 16.4496 58.0854 17.6813 57.5735 18.7531C57.0616 19.8088 56.3098 20.6326 55.318 21.2245C54.3262 21.8164 53.0945 22.1123 51.6229 22.1123ZM51.5989 19.7608C53.0385 19.7608 54.1183 19.3129 54.8381 18.4172C55.5739 17.5214 55.9419 16.4016 55.9419 15.0579C55.9419 14.1462 55.7819 13.3383 55.462 12.6345C55.142 11.9147 54.6622 11.3548 54.0223 10.9549C53.3825 10.539 52.5746 10.3311 51.5989 10.3311C50.1912 10.3311 49.1195 10.763 48.3836 11.6267C47.6478 12.4905 47.2799 13.6343 47.2799 15.0579C47.2799 15.9377 47.4319 16.7375 47.7358 17.4574C48.0557 18.1612 48.5356 18.7211 49.1754 19.137C49.8153 19.5529 50.6231 19.7608 51.5989 19.7608ZM63.6034 21.7764L61.2039 21.7764V8.26754L70.8257 8.26754V10.379L63.6034 10.379V13.6903L69.1221 13.6903V15.6818L63.6034 15.6818V21.7764ZM75.6118 21.7764H73.2124V8.26754L82.8341 8.26754V10.379L75.6118 10.379V13.6903L81.1305 13.6903V15.6818L75.6118 15.6818V21.7764ZM87.6609 19.8088H95.1232V21.7764H85.2375V8.26754L94.8832 8.26754V10.379L87.6609 10.379V13.9302L93.2036 13.9302V15.9457L87.6609 15.9457V19.8088ZM100.161 19.8088L107.624 19.8088V21.7764L97.738 21.7764V8.26754L107.384 8.26754V10.379L100.161 10.379V13.9302L105.704 13.9302V15.9457L100.161 15.9457V19.8088ZM112.83 21.7764H110.358V8.26754H112.83V13.9542H119.236V8.26754H121.684V21.7764H119.236V15.8498H112.83V21.7764ZM124.009 21.7764L128.328 8.26754L132.335 8.26754L136.774 21.7764H134.158L133.007 17.9613L127.752 17.9613L126.6 21.7764H124.009ZM130.367 9.29929L128.328 16.0657H132.431L130.367 9.29929ZM144.774 22.1123C142.854 22.1123 141.39 21.5844 140.383 20.5287C139.391 19.4569 138.895 17.9533 138.895 16.0177V8.26754H141.51V15.9937C141.51 16.9855 141.67 17.7533 141.99 18.2972C142.31 18.8411 142.718 19.225 143.214 19.4489C143.71 19.6729 144.23 19.7848 144.774 19.7848C145.381 19.7848 145.933 19.6809 146.429 19.4729C146.925 19.249 147.317 18.865 147.605 18.3212C147.909 17.7773 148.061 17.0015 148.061 15.9937V8.26754L150.652 8.26754V16.0177C150.652 17.9853 150.156 19.4969 149.164 20.5527C148.189 21.5924 146.725 22.1123 144.774 22.1123ZM158.996 22.0403C158.26 22.0403 157.532 21.9523 156.812 21.7764C156.108 21.6004 155.468 21.3285 154.893 20.9606C154.317 20.5926 153.861 20.1128 153.525 19.5209C153.189 18.913 153.013 18.1852 152.997 17.3374H155.468C155.468 17.4174 155.5 17.5933 155.564 17.8653C155.628 18.1212 155.772 18.4012 155.996 18.7051C156.236 19.009 156.604 19.273 157.1 19.4969C157.612 19.7208 158.3 19.8328 159.164 19.8328C160.107 19.8328 160.803 19.6569 161.251 19.3049C161.715 18.953 161.947 18.5771 161.947 18.1772C161.947 17.7293 161.787 17.3774 161.467 17.1215C161.163 16.8495 160.747 16.6336 160.219 16.4736C159.707 16.2977 159.14 16.1377 158.516 15.9937C157.908 15.8498 157.292 15.6898 156.668 15.5138C156.06 15.3219 155.5 15.0739 154.989 14.77C154.493 14.4501 154.101 14.0422 153.813 13.5463C153.525 13.0504 153.397 12.4186 153.429 11.6507C153.509 10.515 154.053 9.62722 155.061 8.98737C156.068 8.34752 157.404 8.02759 159.068 8.02759C160.027 8.02759 160.915 8.20355 161.731 8.55547C162.563 8.89139 163.227 9.40327 163.723 10.0911C164.234 10.763 164.49 11.6267 164.49 12.6825H162.115C162.115 12.1866 162.003 11.7867 161.779 11.4828C161.555 11.1629 161.267 10.9229 160.915 10.763C160.579 10.587 160.219 10.475 159.835 10.427C159.452 10.363 159.108 10.3311 158.804 10.3311C158.004 10.3311 157.34 10.467 156.812 10.739C156.3 11.0109 156.044 11.4108 156.044 11.9387C156.028 12.3866 156.18 12.7465 156.5 13.0184C156.82 13.2904 157.244 13.5063 157.772 13.6663C158.3 13.8262 158.876 13.9702 159.5 14.0982C160.123 14.2261 160.747 14.3861 161.371 14.5781C161.995 14.754 162.563 14.994 163.075 15.2979C163.587 15.5858 163.986 15.9857 164.274 16.4976C164.562 16.9935 164.682 17.6413 164.634 18.4411C164.57 19.5769 164.018 20.4647 162.979 21.1045C161.939 21.7284 160.611 22.0403 158.996 22.0403Z"
+                  fill="currentColor"></path>
+              </g>
+              <defs>
+                <filter id="filter0_b_1136_3735" x="-3.2347" y="-3.2207" width="173.793" height="31.9951"
+                  filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                  <feflood flood-opacity="0" result="BackgroundImageFix"></feflood>
+                  <fegaussianblur in="BackgroundImageFix" stdDeviation="2"></fegaussianblur>
+                  <fecomposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_1136_3735"></fecomposite>
+                  <feblend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_1136_3735" result="shape">
+                  </feblend>
+                </filter>
+              </defs>
+            </svg>
+          </div>
+          <div class="display_inline">
+            <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="20" viewBox="0 0 95 20" fill="none">
+              <g filter="url(#filter0_b_1136_3749)">
+                <path
+                  d="M9.74201 19.1014C8.442 19.1014 7.23367 18.8597 6.117 18.3764C5.00034 17.893 4.017 17.2264 3.167 16.3764C2.33367 15.5097 1.67534 14.5014 1.192 13.3514C0.725338 12.1847 0.492004 10.943 0.492004 9.62637C0.492004 8.29303 0.725338 7.0597 1.192 5.92637C1.67534 4.77637 2.33367 3.77637 3.167 2.92637C4.017 2.0597 5.00034 1.3847 6.117 0.901366C7.23367 0.418033 8.442 0.176367 9.74201 0.176367C11.042 0.176367 12.2503 0.418033 13.367 0.901366C14.4837 1.3847 15.467 2.0597 16.317 2.92637C17.167 3.77637 17.8253 4.77637 18.292 5.92637C18.7753 7.0597 19.017 8.29303 19.017 9.62637C19.017 10.943 18.7753 12.1847 18.292 13.3514C17.8253 14.5014 17.167 15.5097 16.317 16.3764C15.467 17.2264 14.4837 17.893 13.367 18.3764C12.2503 18.8597 11.042 19.1014 9.74201 19.1014ZM9.74201 17.2514C10.792 17.2514 11.7587 17.0597 12.642 16.6764C13.5253 16.2764 14.292 15.7347 14.942 15.0514C15.6087 14.368 16.1253 13.568 16.492 12.6514C16.8587 11.718 17.042 10.7097 17.042 9.62637C17.042 8.54303 16.8587 7.54303 16.492 6.62637C16.1253 5.69303 15.6087 4.8847 14.942 4.20137C14.292 3.50137 13.5253 2.96803 12.642 2.60137C11.7587 2.21803 10.792 2.02637 9.74201 2.02637C8.70867 2.02637 7.75034 2.21803 6.867 2.60137C5.98367 2.9847 5.20867 3.52637 4.542 4.22637C3.87534 4.9097 3.35867 5.7097 2.992 6.62637C2.62534 7.54303 2.442 8.54303 2.442 9.62637C2.442 10.7097 2.62534 11.718 2.992 12.6514C3.35867 13.568 3.87534 14.368 4.542 15.0514C5.20867 15.7347 5.98367 16.2764 6.867 16.6764C7.75034 17.0597 8.70867 17.2514 9.74201 17.2514ZM5.067 9.65137C5.067 8.6847 5.267 7.82637 5.667 7.07637C6.08367 6.32637 6.65034 5.74303 7.36701 5.32637C8.08367 4.9097 8.90034 4.70137 9.817 4.70137C11.067 4.70137 12.1003 5.0347 12.917 5.70137C13.7337 6.35137 14.2087 7.2347 14.342 8.35137H11.992C11.7253 7.30137 11.0253 6.77637 9.892 6.77637C9.15867 6.77637 8.55867 7.04303 8.092 7.57637C7.62534 8.09303 7.392 8.77637 7.392 9.62637C7.392 10.5097 7.60867 11.2097 8.042 11.7264C8.492 12.243 9.08367 12.5014 9.817 12.5014C11.0003 12.5014 11.7337 11.9764 12.017 10.9264H14.342C14.2587 11.643 14.0087 12.2764 13.592 12.8264C13.1753 13.3764 12.642 13.8097 11.992 14.1264C11.3587 14.4264 10.6337 14.5764 9.817 14.5764C8.88367 14.5764 8.05867 14.3764 7.342 13.9764C6.62534 13.5597 6.067 12.9847 5.667 12.2514C5.267 11.5014 5.067 10.6347 5.067 9.65137ZM35.5125 19.0764C33.7292 19.0764 32.1792 18.693 30.8625 17.9264C29.5625 17.143 28.5458 16.0514 27.8125 14.6514C27.0958 13.2347 26.7375 11.568 26.7375 9.65137C26.7375 7.75137 27.1042 6.09303 27.8375 4.67637C28.5875 3.2597 29.6375 2.1597 30.9875 1.37637C32.3375 0.593033 33.8958 0.201366 35.6625 0.201366C37.1125 0.201366 38.4125 0.468033 39.5625 1.00137C40.7125 1.5347 41.6625 2.2847 42.4125 3.25137C43.1625 4.20137 43.6375 5.3347 43.8375 6.65137H40.4625C40.1458 5.5847 39.5542 4.7597 38.6875 4.17637C37.8375 3.57637 36.7958 3.27637 35.5625 3.27637C34.4625 3.27637 33.4958 3.5347 32.6625 4.05137C31.8458 4.56803 31.2125 5.30137 30.7625 6.25137C30.3125 7.20137 30.0875 8.3347 30.0875 9.65137C30.0875 10.918 30.3125 12.0347 30.7625 13.0014C31.2125 13.9514 31.8458 14.693 32.6625 15.2264C33.4958 15.743 34.4625 16.0014 35.5625 16.0014C36.8125 16.0014 37.8792 15.7014 38.7625 15.1014C39.6625 14.5014 40.2625 13.693 40.5625 12.6764H43.8875C43.6542 13.943 43.1458 15.0597 42.3625 16.0264C41.5958 16.993 40.6208 17.743 39.4375 18.2764C38.2708 18.8097 36.9625 19.0764 35.5125 19.0764ZM62.9072 9.62637C62.9072 11.4764 62.5322 13.118 61.7822 14.5514C61.0322 15.968 59.9906 17.0764 58.6572 17.8764C57.3239 18.6764 55.7822 19.0764 54.0322 19.0764C52.2989 19.0764 50.7656 18.6764 49.4322 17.8764C48.0989 17.0764 47.0572 15.968 46.3072 14.5514C45.5739 13.1347 45.2072 11.5014 45.2072 9.65137C45.2072 7.7847 45.5822 6.14303 46.3322 4.72637C47.0822 3.29303 48.1156 2.17637 49.4322 1.37637C50.7656 0.576367 52.3072 0.176367 54.0572 0.176367C55.8072 0.176367 57.3406 0.576367 58.6572 1.37637C59.9906 2.17637 61.0322 3.2847 61.7822 4.70137C62.5322 6.11803 62.9072 7.7597 62.9072 9.62637ZM59.5572 9.62637C59.5572 8.32637 59.3322 7.20137 58.8822 6.25137C58.4322 5.30137 57.7989 4.56803 56.9822 4.05137C56.1656 3.51803 55.1906 3.25137 54.0572 3.25137C52.9406 3.25137 51.9656 3.51803 51.1322 4.05137C50.3156 4.56803 49.6822 5.30137 49.2322 6.25137C48.7822 7.20137 48.5572 8.32637 48.5572 9.62637C48.5572 10.9264 48.7822 12.0597 49.2322 13.0264C49.6822 13.9764 50.3156 14.7097 51.1322 15.2264C51.9656 15.743 52.9406 16.0014 54.0572 16.0014C55.1906 16.0014 56.1656 15.743 56.9822 15.2264C57.7989 14.693 58.4322 13.9514 58.8822 13.0014C59.3322 12.0347 59.5572 10.9097 59.5572 9.62637ZM68.6106 0.501367V18.7764H65.4106V0.501367H68.6106ZM72.6356 12.4764H67.8356V9.62637H71.9606C73.0606 9.62637 73.8939 9.35137 74.4606 8.80137C75.0439 8.2347 75.3356 7.45137 75.3356 6.45137C75.3356 5.45137 75.0439 4.6847 74.4606 4.15137C73.8939 3.61803 73.0772 3.35137 72.0106 3.35137H67.5356V0.501367H72.6356C73.8689 0.501367 74.9356 0.751367 75.8356 1.25137C76.7356 1.75137 77.4356 2.45137 77.9356 3.35137C78.4356 4.2347 78.6856 5.27637 78.6856 6.47637C78.6856 7.64303 78.4356 8.6847 77.9356 9.60137C77.4356 10.5014 76.7356 11.2097 75.8356 11.7264C74.9356 12.2264 73.8689 12.4764 72.6356 12.4764ZM85.2774 11.5764L79.1024 0.501367H82.6774L86.2774 7.15137C86.4107 7.40137 86.5274 7.6347 86.6274 7.85137C86.7274 8.06803 86.8274 8.2847 86.9274 8.50137C87.0107 8.35137 87.0774 8.2097 87.1274 8.07637C87.1774 7.94303 87.2357 7.8097 87.3024 7.67637C87.3857 7.52637 87.4774 7.35137 87.5774 7.15137L91.1524 0.501367H94.6274L88.4774 11.5764V18.7764H85.2774V11.5764Z"
+                  fill="currentColor"></path>
+              </g>
+              <defs>
+                <filter id="filter0_b_1136_3749" x="-3.508" y="-3.82324" width="102.135" height="26.9248"
+                  filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                  <feflood flood-opacity="0" result="BackgroundImageFix"></feflood>
+                  <fegaussianblur in="BackgroundImageFix" stdDeviation="2"></fegaussianblur>
+                  <fecomposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_1136_3749"></fecomposite>
+                  <feblend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_1136_3749" result="shape">
+                  </feblend>
+                </filter>
+              </defs>
+            </svg>
+          </div>
+          <div class="display_inline">
+            <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="34" viewBox="0 0 104 34" fill="none">
+              <g filter="url(#filter0_b_1136_3746)">
+                <rect x="1.67465" y="1.11026" width="100.701" height="31.3321" rx="15.6661" stroke="currentColor"
+                  stroke-width="2.23223"></rect>
+                <path d="M16.4811 12.4669H12.9854V9.93555H22.4679V12.4669H18.9321V23.6169H16.4811V12.4669Z"
+                  fill="currentColor"></path>
+                <path
+                  d="M32.8115 23.6169H30.2801V17.9113H25.8804V23.6169H23.329V9.93555H25.8804V15.621H30.2801V9.93555H32.8115V23.6169Z"
+                  fill="currentColor"></path>
+                <path
+                  d="M36.9979 21.3065H43.8084V23.6169H34.4063V9.93555H43.8084V12.2459H36.9979V15.621H43.8084V17.9113H36.9979V21.3065Z"
+                  fill="currentColor"></path>
+                <path
+                  d="M45.884 16.5251C45.884 16.0295 46.0045 15.6813 46.2456 15.4804C46.4867 15.2795 46.7746 15.1791 47.1095 15.1791C47.4577 15.1791 47.7524 15.2795 47.9934 15.4804C48.2479 15.6813 48.3752 16.0295 48.3752 16.5251C48.3752 17.0072 48.2479 17.3555 47.9934 17.5698C47.7524 17.7841 47.4577 17.8912 47.1095 17.8912C46.7746 17.8912 46.4867 17.7841 46.2456 17.5698C46.0045 17.3555 45.884 17.0072 45.884 16.5251Z"
+                  fill="currentColor"></path>
+                <path
+                  d="M55.9808 9.93555C56.5032 9.93555 56.992 10.036 57.4474 10.2369C57.9028 10.4244 58.2912 10.6856 58.6126 11.0204C58.9474 11.3552 59.2086 11.7503 59.3961 12.2057C59.597 12.6611 59.6975 13.1433 59.6975 13.6522V14.2549C59.6975 14.7639 59.597 15.246 59.3961 15.7014C59.2086 16.1434 58.9474 16.5385 58.6126 16.8867C58.2912 17.2215 57.9028 17.4827 57.4474 17.6702C56.992 17.8577 56.5032 17.9515 55.9808 17.9515H52.5253V23.6169H50.1145V9.93555H55.9808ZM52.5253 12.3263V15.5608H55.579C56.1549 15.5608 56.5768 15.4201 56.8447 15.1389C57.1126 14.8576 57.2465 14.4625 57.2465 13.9536C57.2465 13.4714 57.1126 13.083 56.8447 12.7883C56.5768 12.4803 56.1549 12.3263 55.579 12.3263H52.5253Z"
+                  fill="currentColor"></path>
+                <path
+                  d="M67.0302 21.5275H63.3537L62.8515 23.6169H60.4206L63.9363 9.93555H66.548L69.9232 23.6169H67.5123L67.0302 21.5275ZM63.8359 19.4984H66.5681L65.3024 13.9134H65.1618L63.8359 19.4984Z"
+                  fill="currentColor"></path>
+                <path
+                  d="M77.3601 21.5275H73.6836L73.1814 23.6169H70.7505L74.2662 9.93555H76.8779L80.2531 23.6169H77.8422L77.3601 21.5275ZM74.1658 19.4984H76.898L75.6323 13.9134H75.4917L74.1658 19.4984Z"
+                  fill="currentColor"></path>
+                <path
+                  d="M85.902 16.6858L88.4735 20.1614C88.9155 20.7507 89.3508 21.3333 89.7794 21.9092C90.2079 22.4851 90.6365 23.0544 91.0651 23.6169H88.3931L84.2948 18.2127H84.1742V23.6169H81.5826V9.93555H84.1742V15.3398H84.2948L88.3931 9.93555H91.045L85.902 16.6858Z"
+                  fill="currentColor"></path>
+              </g>
+              <defs>
+                <filter id="filter0_b_1136_3746" x="-3.44147" y="-4.00586" width="110.933" height="41.5645"
+                  filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                  <feflood flood-opacity="0" result="BackgroundImageFix"></feflood>
+                  <fegaussianblur in="BackgroundImageFix" stdDeviation="2"></fegaussianblur>
+                  <fecomposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_1136_3746"></fecomposite>
+                  <feblend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_1136_3746" result="shape">
+                  </feblend>
+                </filter>
+              </defs>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section is-secondary">
+    <div class="container">
+      <div class="header is-align-center heading-responsive_wrapper">
+        <div class="eyebrow">Tính năng nổi bật</div>
+        <h2 class="heading_h1">Quản lý thư viện dễ dàng</h2>
+      </div>
+      <div class="w-layout-grid grid_2-col tablet-1-col gap-large">
+        <div id="w-node-cb5e9a5d-c0ee-e50f-1f9c-0e974178fb50-4178fb4c"
+          class="z-index_2 w-node-_16627604-86a2-8b9d-6dd4-459e9dabc096-0e70943c">
+          <div id="w-node-cb5e9a5d-c0ee-e50f-1f9c-0e974178fb51-4178fb4c"
+            class="flex_vertical w-node-_16627604-86a2-8b9d-6dd4-459e9dabc095-0e70943c">
+            <div id="w-node-cb5e9a5d-c0ee-e50f-1f9c-0e974178fb52-4178fb4c"
+              class="flex_vertical ratio_2x3 is-y-center w-node-_16627604-86a2-8b9d-6dd4-459e9dabc06f-0e70943c">
+              <div class="card_body height_auto_tablet">
+                <div class="eyebrow">Đăng ký &amp; đăng nhập</div>
+                <h2>Bắt đầu chỉ với vài bước</h2>
+                <p class="paragraph_large text-width_small">
+                  Tạo tài khoản nhanh, đăng nhập đơn giản để sử dụng mọi chức
+                  năng thư viện. An toàn, tiện lợi cho học sinh.
+                </p>
+                <div class="button-group">
+                  <a href="register.html" class="button is-secondary w-button">Đăng ký</a>
+                </div>
+              </div>
+            </div>
+            <div id="trigger-item-2"
+              class="flex_vertical ratio_2x3 is-y-center w-node-_16627604-86a2-8b9d-6dd4-459e9dabc07a-0e70943c">
+              <div class="card_body height_auto_tablet backdrop-filter_blur">
+                <div class="eyebrow">Tìm kiếm sách</div>
+                <h2>Tìm sách siêu nhanh</h2>
+                <p class="paragraph_large text-width_small">
+                  Nhập tên sách hoặc tác giả để tìm ngay. Xem tình trạng sách
+                  còn hay đã mượn tức thì.
+                </p>
+                <div class="button-group">
+                  <a href="search.html" class="button is-secondary w-button">Tìm kiếm</a>
+                </div>
+              </div>
+            </div>
+            <div id="trigger-item-3"
+              class="flex_vertical ratio_2x3 is-y-center w-node-_16627604-86a2-8b9d-6dd4-459e9dabc087-0e70943c">
+              <div class="card_body height_auto_tablet backdrop-filter_blur">
+                <div class="eyebrow">Số lượng &amp; trạng thái</div>
+                <h2>Cập nhật sách liên tục</h2>
+                <p class="paragraph_large text-width_small">
+                  Xem số sách trên kệ, số lượng còn lại và đánh dấu sách yêu
+                  thích. Quản lý sách chưa bao giờ dễ hơn.
+                </p>
+                <div class="button-group">
+                  <a href="search.html" class="button is-secondary w-button">Xem ngay</a>
+                </div>
+              </div>
+            </div>
+            <div id="trigger-item-4"
+              class="flex_vertical ratio_2x3 is-y-center w-node-_16627604-86a2-8b9d-6dd4-459e9dabc094-0e70943c">
+              <div class="card_body height_auto_tablet backdrop-filter_blur">
+                <div class="eyebrow">Hỗ trợ &amp; giới thiệu</div>
+                <h2>Luôn đồng hành cùng bạn</h2>
+                <p class="paragraph_large text-width_small">
+                  Cần giúp đỡ? Xem hướng dẫn sử dụng hoặc tìm hiểu thêm về thư
+                  viện. Đội ngũ luôn sẵn sàng hỗ trợ.
+                </p>
+                <div class="button-group">
+                  <a href="support.html#contact" class="button is-secondary w-button">Hỗ trợ</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="w-node-cb5e9a5d-c0ee-e50f-1f9c-0e974178fb7e-4178fb4c"
+          class="position_sticky is-top-section-padding w-node-_16627604-86a2-8b9d-6dd4-459e9dabc0a0-0e70943c">
+          <div class="grid_1-col image-ratio_2x3 radius_card overflow_hidden">
+            <div id="w-node-_227a68f8-d286-1a5b-a637-763009224013-4178fb4c"
+              class="image-ratio_auto w-node-_16627604-86a2-8b9d-6dd4-459e9dabc098-0e70943c">
+              <img width="592" height="888"
+                alt="[interface] image of employee interacting with hr software (for a hr tech)"
+                src="https://cdn.prod.website-files.com/6919278bb6ca75d20e70942c/691927f28256954751ab4d86_94620138-a4ec-4260-964f-ca3816eebd4b.avif"
+                loading="lazy" data-aisg-image-id="68aa1528-1ff9-4b91-953b-5cde13a6846e" class="image image_cover" />
+            </div>
+            <a id="w-node-cb5e9a5d-c0ee-e50f-1f9c-0e974178fb81-4178fb4c" href="#" aria-label="image-2"
+              class="custom_target-image w-node-_16627604-86a2-8b9d-6dd4-459e9dabc09a-0e70943c w-inline-block"><img
+                width="592" height="888" alt="[background image] image of librarystyle setting (for a bookstore)"
+                src="https://cdn.prod.website-files.com/6919278bb6ca75d20e70942c/691927f2c60a08605580c2f7_d4935ea2-e8d5-439f-ae3f-72fe0e2f9f92.avif"
+                loading="lazy" data-aisg-image-id="645d072d-3257-49d7-9c4e-f1b995160946"
+                class="image image_cover" /></a><a id="w-node-cb5e9a5d-c0ee-e50f-1f9c-0e974178fb83-4178fb4c" href="#"
+              aria-label="image-3"
+              class="custom_target-image w-node-_16627604-86a2-8b9d-6dd4-459e9dabc09c-0e70943c w-inline-block"><img
+                width="592" height="888"
+                alt="[digital project] image of interface explaining ai curriculum (for an ai education tech company)"
+                src="https://cdn.prod.website-files.com/6919278bb6ca75d20e70942c/691927f26182cc5894fb99f3_ea6efdce-12e0-4057-bb17-229e710fe54f.avif"
+                loading="lazy" data-aisg-image-id="cca323c4-2292-4404-aef7-b7d9cdca48f7"
+                class="image image_cover" /></a><a id="w-node-cb5e9a5d-c0ee-e50f-1f9c-0e974178fb85-4178fb4c" href="#"
+              aria-label="image-4"
+              class="custom_target-image w-node-_16627604-86a2-8b9d-6dd4-459e9dabc09e-0e70943c w-inline-block"><img
+                width="592" height="888" alt="image of group study dynamics"
+                src="https://cdn.prod.website-files.com/6919278bb6ca75d20e70942c/691927f482d8ac534e39f862_51750231-139c-4051-a968-09d0e58296f1.avif"
+                loading="lazy" data-aisg-image-id="f399cba2-a38b-430d-8a39-b467686bb6fc"
+                class="image image_cover" /></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section is-inverse">
+    <div class="container">
+      <div class="header">
+        <h2 class="heading_h2 max-width_large">Quản lý sách dễ dàng</h2>
+      </div>
+      <div class="w-layout-grid grid_3-col gap-xsmall">
+        <a href="#" class="card-link on-inverse w-inline-block">
+          <div class="grid_1-col image-ratio_1x1">
+            <div id="w-node-e532c705-1268-77a4-fb96-1c3db7c5d22d-5fc59608"
+              class="position_relative w-node-_2660748a-0927-470c-722b-49397b5ea64b-0e70943c">
+              <img width="405" height="405"
+                alt="image of a person asking a question at an information counter (for a mobility and transportation)"
+                src="https://cdn.prod.website-files.com/6919278bb6ca75d20e70942c/691927f286702b2d2294ecec_9d07866d-4738-4662-b470-85b23e23d038.avif"
+                loading="lazy" data-aisg-image-id="ec633245-5aea-459e-8ed0-4904b2830a5e" class="image image_cover" />
+              <div class="overlay_opacity-middle"></div>
+            </div>
+            <div id="w-node-_11f3a47a-54a3-ff8c-fc06-521e23b39c01-5fc59608"
+              class="position_relative padding_small text-color_on-overlay z-index_2 w-node-_2660748a-0927-470c-722b-49397b5ea650-0e70943c">
+              <div class="eyebrow">Tình trạng</div>
+              <p class="heading_h4">Sách còn lại, cập nhật liên tục.</p>
+            </div>
+          </div>
+        </a><a href="#" class="card-link on-inverse w-inline-block">
+          <div class="grid_1-col image-ratio_1x1">
+            <div id="w-node-dfb91586-5204-febd-5138-dbb47ae27b80-5fc59608"
+              class="position_relative w-node-_2660748a-0927-470c-722b-49397b5ea655-0e70943c">
+              <img width="405" height="405" alt="image of classroom setting (for a edtech)"
+                src="https://cdn.prod.website-files.com/6919278bb6ca75d20e70942c/691927f424a9b9431e517f00_d8d15b16-72cf-47ce-86ee-f0561d982f9d.avif"
+                loading="lazy" data-aisg-image-id="434b921b-4862-4679-af0e-50d138be547a" class="image image_cover" />
+              <div class="overlay_opacity-middle"></div>
+            </div>
+            <div id="w-node-dfb91586-5204-febd-5138-dbb47ae27b83-5fc59608"
+              class="position_relative padding_small text-color_on-overlay z-index_2 w-node-_2660748a-0927-470c-722b-49397b5ea65a-0e70943c">
+              <div class="eyebrow">Yêu thích</div>
+              <p class="heading_h4">Đánh dấu sách yêu thích nhanh.</p>
+            </div>
+          </div>
+        </a><a href="#" class="card-link on-inverse w-inline-block">
+          <div class="grid_1-col image-ratio_1x1">
+            <div id="w-node-_09010755-30cb-4154-ce29-3b8edfe474cf-5fc59608"
+              class="position_relative w-node-_2660748a-0927-470c-722b-49397b5ea65f-0e70943c">
+              <img width="405" height="405" alt="image of students using technology for edtech"
+                src="https://cdn.prod.website-files.com/6919278bb6ca75d20e70942c/691927f46437a3b0acb299ce_cd6869bc-1873-48f5-bf50-699a34fa8115.avif"
+                loading="lazy" data-aisg-image-id="759ba717-1c53-425a-a3a3-0ab894948fbf" class="image image_cover" />
+              <div class="overlay_opacity-middle"></div>
+            </div>
+            <div id="w-node-_09010755-30cb-4154-ce29-3b8edfe474d2-5fc59608"
+              class="position_relative padding_small text-color_on-overlay z-index_2 w-node-_2660748a-0927-470c-722b-49397b5ea664-0e70943c">
+              <div class="eyebrow">Trên kệ</div>
+              <p class="heading_h4">Kiểm tra sách có sẵn trên kệ.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+  <section class="section is-secondary">
+    <div class="container">
+      <div class="header">
+        <h2 class="heading_h2 max-width_large">Khám phá thư viện mỗi ngày</h2>
+      </div>
+      <div class="w-layout-grid grid_3-col tablet-1-col gap-small">
+        <a href="#" class="content-block-link w-inline-block">
+          <div class="image-ratio_2x3 margin-bottom_xsmall ratio_1x1_mobile-l">
+            <img width="395" height="592" alt="image of students using technology for edtech"
+              src="./img/thu vien.jpg"
+              loading="lazy" data-aisg-image-id="4a7df972-1d50-425a-b436-dbc1dad792cf" class="image_cover" />
+          </div>
+          <h3 class="heading_h4">Tin mới &amp; sự kiện</h3>
+          <div>
+            Cập nhật hoạt động, sự kiện, thông báo dành cho học sinh.
+          </div>
+        </a><a href="#" class="content-block-link w-inline-block">
+          <div class="image-ratio_2x3 margin-bottom_xsmall ratio_1x1_mobile-l">
+            <img width="395" height="592" alt="[background image] image of librarystyle setting (for a bookstore)"
+              src="./img/thu vien.jpg"
+              loading="lazy" data-aisg-image-id="645d072d-3257-49d7-9c4e-f1b995160946" class="image_cover" />
+          </div>
+          <h3 class="heading_h4">Tài liệu học tập nổi bật</h3>
+          <div>
+            Tìm sách tham khảo, tài liệu hữu ích và hướng dẫn sử dụng thư
+            viện.
+          </div>
+        </a><a href="#" class="content-block-link w-inline-block">
+          <div class="image-ratio_2x3 margin-bottom_xsmall ratio_1x1_mobile-l">
+            <img width="395" height="592"
+              alt="image of a person working on a computer in an office setting (for a mobility and transportation)"
+              src="./img/ncthang2-150x150.jpg"
+              loading="lazy" data-aisg-image-id="63d43b17-dca1-4fc1-bb22-3c6d4f48131d" class="image_cover" />
+          </div>
+          <h3 class="heading_h4">Góc chia sẻ bạn đọc</h3>
+          <div>
+            Chia sẻ cảm nhận, kinh nghiệm và lời khuyên từ các bạn học sinh.
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div id="w-node-f77ca9cc-b6e2-f232-f9c5-fa698699d146-8699d143"
+        class="header w-node-_353282b8-bcec-3889-000d-bfddac7c4a0c-0e70943c">
+        <div class="eyebrow">Câu hỏi thường gặp</div>
+        <h2>Giải đáp thắc mắc nhanh</h2>
+        <p class="subheading">
+          Bạn có thắc mắc về cách sử dụng? Xem câu trả lời cho các vấn đề phổ
+          biến nhất bên dưới.
+        </p>
+      </div>
+      <div id="w-node-f77ca9cc-b6e2-f232-f9c5-fa698699d14d-8699d143"
+        class="w-layout-grid grid_2-col gap-medium w-node-_353282b8-bcec-3889-000d-bfddac7c4b5f-0e70943c">
+        <div>
+          <h3 class="heading_h4">Cách đăng ký tài khoản?</h3>
+          <div class="rich-text w-richtext">
+            <p>
+              Nhấn nút Đăng ký, điền thông tin cá nhân và xác nhận email để
+              bắt đầu sử dụng.
+            </p>
+          </div>
+        </div>
+        <div>
+          <h3 class="heading_h4">Tìm sách như thế nào?</h3>
+          <div class="rich-text w-richtext">
+            <p>
+              Nhập tên sách, tác giả hoặc thể loại vào ô tìm kiếm để xem kết
+              quả ngay.
+            </p>
+          </div>
+        </div>
+        <div>
+          <h3 class="heading_h4">Làm sao biết sách còn hay hết?</h3>
+          <div class="rich-text w-richtext">
+            <p>
+              Mỗi cuốn sách sẽ hiển thị số lượng còn lại và trạng thái. Nếu
+              hết, bạn có thể đặt trước.
+            </p>
+          </div>
+        </div>
+        <div>
+          <h3 class="heading_h4">Có thể đánh dấu sách yêu thích không?</h3>
+          <div class="rich-text w-richtext">
+            <p>
+              Nhấn vào biểu tượng trái tim trên sách để thêm vào danh sách yêu
+              thích và dễ tìm lại.
+            </p>
+          </div>
+        </div>
+        <div>
+          <h3 class="heading_h4">Quên mật khẩu thì làm sao?</h3>
+          <div class="rich-text w-richtext">
+            <p>
+              Chọn &#x27;Quên mật khẩu&#x27; ở trang đăng nhập, nhập email và
+              làm theo hướng dẫn để đặt lại.
+            </p>
+          </div>
+        </div>
+        <div>
+          <h3 class="heading_h4">Làm thế nào để liên hệ hỗ trợ?</h3>
+          <div class="rich-text w-richtext">
+            <p>
+              Gửi câu hỏi qua mục Hỗ trợ trên web hoặc liên hệ trực tiếp với
+              nhân viên để được giúp đỡ.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section is-secondary">
+    <div class="container">
+      <div class="card on-secondary">
+        <div class="padding_small">
+          <div class="w-layout-grid grid_3-col tablet-1-col gap-small">
+            <div id="w-node-_05a65c5a-bd43-3049-fde9-141ed4a4c7c5-d4a4c7c0"
+              class="flex_horizontal is-y-center gap-xsmall is-wrap w-node-_03cb8fdb-9df5-b608-e726-d3ec989f67c9-0e70943c">
+              <div>
+                <div class="heading_h2">Quản lí sách dễ dàng</div>
+                <p class="subheading margin-bottom_none">
+                  Tìm kiếm, mượn trả, quản lí sách nhanh chóng. Giao diện thân
+                  thiện, phù hợp học sinh cấp 2.
+                </p>
+              </div>
+            </div>
+            <a id="w-node-_05a65c5a-bd43-3049-fde9-141ed4a4c7cd-d4a4c7c0" href="register.html"
+              class="button w-node-_03cb8fdb-9df5-b608-e726-d3ec989f67d0-0e70943c w-button">Bắt đầu</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer is-inverse">
+    <div class="container">
+      <div class="w-layout-grid grid_4-col gap-medium">
+        <ul role="list" class="margin-bottom_none w-list-unstyled">
+          <li>
+            <h2 class="heading_h6 text-color_secondary">Chức năng</h2>
+          </li>
+          <li>
+            <a href="register.html" class="footer_link on-inverse w-inline-block">
+              <div>Đăng ký</div>
+            </a>
+          </li>
+          <li>
+            <a href="login.html" class="footer_link on-inverse w-inline-block">
+              <div>Đăng nhập</div>
+            </a>
+          </li>
+          <li>
+            <a href="search.html" class="footer_link on-inverse w-inline-block">
+              <div>Tìm kiếm</div>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="footer_link on-inverse w-inline-block">
+              <div>Sách</div>
+            </a>
+          </li>
+          <li>
+            <a href="support.html#contact" class="footer_link on-inverse w-inline-block">
+              <div>Hỗ trợ</div>
+            </a>
+          </li>
+        </ul>
+        <ul role="list" class="margin-bottom_none w-list-unstyled">
+          <li>
+            <h2 class="heading_h6 text-color_secondary">Thông tin</h2>
+          </li>
+          <li>
+            <a href="services.html" class="footer_link on-inverse w-inline-block">
+              <div>Giới thiệu</div>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="footer_link on-inverse w-inline-block">
+              <div>Tin tức</div>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="footer_link on-inverse w-inline-block">
+              <div>Hướng dẫn</div>
+            </a>
+          </li>
+          <li>
+            <a href="support.html#contact" class="footer_link on-inverse w-inline-block">
+              <div>Liên hệ</div>
+            </a>
+          </li>
+          <li>
+            <a href="support.html#faq" class="footer_link on-inverse w-inline-block">
+              <div>FAQ</div>
+            </a>
+          </li>
+        </ul>
+        <ul role="list" aria-label="Social media links" class="margin-bottom_none w-list-unstyled">
+          <li>
+            <h2 class="heading_h6 text-color_secondary">Kết nối</h2>
+          </li>
+          <li>
+            <a href="#" class="text-button footer_link w-inline-block">
+              <div class="footer_icon">
+                <svg width="100%" height="100%" viewBox="0 0 16 16">
+                  <path
+                    d="M16,8.048a8,8,0,1,0-9.25,7.9V10.36H4.719V8.048H6.75V6.285A2.822,2.822,0,0,1,9.771,3.173a12.2,12.2,0,0,1,1.791.156V5.3H10.554a1.155,1.155,0,0,0-1.3,1.25v1.5h2.219l-.355,2.312H9.25v5.591A8,8,0,0,0,16,8.048Z"
+                    fill="currentColor"></path>
+                </svg>
+              </div>
+              <div>Facebook</div>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-button footer_link w-inline-block">
+              <div class="footer_icon">
+                <svg width="100%" height="100%" viewBox="0 0 16 16">
+                  <path
+                    d="M8,1.441c2.136,0,2.389.009,3.233.047a4.419,4.419,0,0,1,1.485.276,2.472,2.472,0,0,1,.92.6,2.472,2.472,0,0,1,.6.92,4.419,4.419,0,0,1,.276,1.485c.038.844.047,1.1.047,3.233s-.009,2.389-.047,3.233a4.419,4.419,0,0,1-.276,1.485,2.644,2.644,0,0,1-1.518,1.518,4.419,4.419,0,0,1-1.485.276c-.844.038-1.1.047-3.233.047s-2.389-.009-3.233-.047a4.419,4.419,0,0,1-1.485-.276,2.472,2.472,0,0,1-.92-.6,2.472,2.472,0,0,1-.6-.92,4.419,4.419,0,0,1-.276-1.485c-.038-.844-.047-1.1-.047-3.233s.009-2.389.047-3.233a4.419,4.419,0,0,1,.276-1.485,2.472,2.472,0,0,1,.6-.92,2.472,2.472,0,0,1,.92-.6,4.419,4.419,0,0,1,1.485-.276c.844-.038,1.1-.047,3.233-.047M8,0C5.827,0,5.555.009,4.7.048A5.868,5.868,0,0,0,2.76.42a3.908,3.908,0,0,0-1.417.923A3.908,3.908,0,0,0,.42,2.76,5.868,5.868,0,0,0,.048,4.7C.009,5.555,0,5.827,0,8s.009,2.445.048,3.3A5.868,5.868,0,0,0,.42,13.24a3.908,3.908,0,0,0,.923,1.417,3.908,3.908,0,0,0,1.417.923,5.868,5.868,0,0,0,1.942.372C5.555,15.991,5.827,16,8,16s2.445-.009,3.3-.048a5.868,5.868,0,0,0,1.942-.372,4.094,4.094,0,0,0,2.34-2.34,5.868,5.868,0,0,0,.372-1.942c.039-.853.048-1.125.048-3.3s-.009-2.445-.048-3.3A5.868,5.868,0,0,0,15.58,2.76a3.908,3.908,0,0,0-.923-1.417A3.908,3.908,0,0,0,13.24.42,5.868,5.868,0,0,0,11.3.048C10.445.009,10.173,0,8,0Z"
+                    fill="currentColor"></path>
+                  <path
+                    d="M8,3.892A4.108,4.108,0,1,0,12.108,8,4.108,4.108,0,0,0,8,3.892Zm0,6.775A2.667,2.667,0,1,1,10.667,8,2.667,2.667,0,0,1,8,10.667Z"
+                    fill="currentColor"></path>
+                  <circle cx="12.27" cy="3.73" r="0.96" fill="currentColor"></circle>
+                </svg>
+              </div>
+              <div>Instagram</div>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-button footer_link w-inline-block">
+              <div class="footer_icon">
+                <svg width="100%" height="100%" viewBox="0 0 16 16">
+                  <path
+                    d="M12.3723 1.16992H14.6895L9.6272 6.95576L15.5825 14.829H10.9196L7.26734 10.0539L3.08837 14.829H0.769833L6.18442 8.64037L0.471436 1.16992H5.2528L8.55409 5.53451L12.3723 1.16992ZM11.5591 13.4421H12.843L4.55514 2.48399H3.17733L11.5591 13.4421Z"
+                    fill="currentColor"></path>
+                </svg>
+              </div>
+              <div>X</div>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-button footer_link w-inline-block">
+              <div class="footer_icon">
+                <svg width="100%" height="100%" viewBox="0 0 16 16">
+                  <path
+                    d="M15.3,0H0.7C0.3,0,0,0.3,0,0.7v14.7C0,15.7,0.3,16,0.7,16h14.7c0.4,0,0.7-0.3,0.7-0.7V0.7 C16,0.3,15.7,0,15.3,0z M4.7,13.6H2.4V6h2.4V13.6z M3.6,5C2.8,5,2.2,4.3,2.2,3.6c0-0.8,0.6-1.4,1.4-1.4c0.8,0,1.4,0.6,1.4,1.4 C4.9,4.3,4.3,5,3.6,5z M13.6,13.6h-2.4V9.9c0-0.9,0-2-1.2-2c-1.2,0-1.4,1-1.4,2v3.8H6.2V6h2.3v1h0c0.3-0.6,1.1-1.2,2.2-1.2 c2.4,0,2.8,1.6,2.8,3.6V13.6z"
+                    fill="currentColor"></path>
+                </svg>
+              </div>
+              <div>LinkedIn</div>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-button footer_link w-inline-block">
+              <div class="footer_icon">
+                <svg width="100%" height="100%" viewBox="0 0 16 16">
+                  <path
+                    d="M15.8,4.8c-0.2-1.3-0.8-2.2-2.2-2.4C11.4,2,8,2,8,2S4.6,2,2.4,2.4C1,2.6,0.3,3.5,0.2,4.8C0,6.1,0,8,0,8 s0,1.9,0.2,3.2c0.2,1.3,0.8,2.2,2.2,2.4C4.6,14,8,14,8,14s3.4,0,5.6-0.4c1.4-0.3,2-1.1,2.2-2.4C16,9.9,16,8,16,8S16,6.1,15.8,4.8z M6,11V5l5,3L6,11z"
+                    fill="currentColor"></path>
+                </svg>
+              </div>
+              <div>YouTube</div>
+            </a>
+          </li>
+        </ul>
+        <div id="w-node-_19f8a62d-5d38-7536-bb51-634ec026720c-e4dfa989"
+          class="flex_vertical gap-small w-node-_0aa6230d-dd49-939b-e163-9e4ed2503a1d-d2503999">
+          <div>
+            <h2 class="heading_h6 text-color_secondary">Cần hỗ trợ?</h2>
+            <a href="support.html#contact" class="button on-inverse w-button">Liên hệ</a>
+          </div>
+          <div>
+            <h2 class="heading_h6 text-color_secondary">Nhận tin mới</h2>
+            <p class="margin-bottom_xsmall text-color_secondary">
+              Đăng ký nhận thông báo sách mới, sự kiện.
+            </p>
+            <div class="margin-bottom_none width_100percent w-form">
+              <form method="get" data-wf-element-id="0aa6230d-dd49-939b-e163-9e4ed2503a48" name="wf-form-Subscribe"
+                data-name="Subscribe" id="wf-form-Subscribe" data-wf-page-id="6919278db6ca75d20e70943c"
+                class="flex_horizontal flex_vertical gap-xsmall" data-turnstile-sitekey="0x4AAAAAAAQTptj2So4dx43e">
+                <div class="input margin-bottom_none">
+                  <label for="subscribe-email-2" class="input_label screen-reader">Email</label><input
+                    class="input_field on-inverse w-input" maxlength="256" name="email-2" data-name="Email 2"
+                    placeholder="Email" type="email" id="subscribe-email" required="" />
+                </div>
+                <input type="submit" data-wait="Please wait..." role="button" class="button on-inverse w-button"
+                  value="Subscribe" />
+              </form>
+              <p class="paragraph_small margin-top_xsmall margin-bottom_none">
+                Xem thêm<a href="#" class="text-link is-secondary text-span_padding on-inverse">chính sách riêng tư</a>.
+              </p>
+              <div class="footer_form_success-message w-form-done">
+                <div>Cảm ơn! Đã gửi thành công!</div>
+              </div>
+              <div class="w-form-fail">
+                <div>Rất tiếc! Có lỗi khi gửi.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="divider margin-top_small margin-bottom_small"></div>
+      <div class="footer_bottom">
+        <div class="text-color_secondary">
+          © 2025 Library Management System
+        </div>
+        <ul role="list" class="button-group margin_none gap-small w-list-unstyled">
+          <li class="margin-bottom_none">
+            <a href="#" class="footer_link on-inverse w-inline-block">
+              <div>Điều khoản</div>
+            </a>
+          </li>
+          <li class="margin-bottom_none">
+            <a href="#" class="footer_link on-inverse w-inline-block">
+              <div>Bảo mật</div>
+            </a>
+          </li>
+          <li class="margin-bottom_none">
+            <a href="#" class="footer_link on-inverse w-inline-block">
+              <div>Hỗ trợ</div>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Code injected by live-server -->
+  <script>
+    // <![CDATA[  <-- For SVG support
+    if ("WebSocket" in window) {
+      (function () {
+        function refreshCSS() {
+          var sheets = [].slice.call(document.getElementsByTagName("link"));
+          var head = document.getElementsByTagName("head")[0];
+          for (var i = 0; i < sheets.length; ++i) {
+            var elem = sheets[i];
+            var parent = elem.parentElement || head;
+            parent.removeChild(elem);
+            var rel = elem.rel;
+            if (
+              (elem.href && typeof rel != "string") ||
+              rel.length == 0 ||
+              rel.toLowerCase() == "stylesheet"
+            ) {
+              var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, "");
+              elem.href =
+                url +
+                (url.indexOf("?") >= 0 ? "&" : "?") +
+                "_cacheOverride=" +
+                new Date().valueOf();
+            }
+            parent.appendChild(elem);
+          }
+        }
+        var protocol =
+          window.location.protocol === "http:" ? "ws://" : "wss://";
+        var address =
+          protocol + window.location.host + window.location.pathname + "/ws";
+        var socket = new WebSocket(address);
+        socket.onmessage = function (msg) {
+          if (msg.data == "reload") window.location.reload();
+          else if (msg.data == "refreshcss") refreshCSS();
+        };
+        if (
+          sessionStorage &&
+          !sessionStorage.getItem("IsThisFirstTime_Log_From_LiveServer")
+        ) {
+          console.log("Live reload enabled.");
+          sessionStorage.setItem("IsThisFirstTime_Log_From_LiveServer", true);
+        }
+      })();
+    } else {
+      console.error(
+        "Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading."
+      );
+    }
+    // ]]>
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bảng điều khiển quản trị thư viện</title>
+    <link rel="stylesheet" href="../user-profile/css/style.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">
+            <img src="../user-profile/img/hc-vin-nong-nghip-vit-nam.jpg" alt="Học viện Nông nghiệp Việt Nam" width="48" height="48" style="object-fit: cover; border-radius: 8px;" />
+          </span>
+          <div>
+            <p class="brand-name">LibAdmin</p>
+            <p class="brand-subtitle">Quản trị viên</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <p class="nav-label">Điều hướng</p>
+          <a href="index.html" class="nav-link is-active">Tổng quan</a>
+          <a href="books.html" class="nav-link">Quản lý sách</a>
+          <a href="readers.html" class="nav-link">Quản lý độc giả</a>
+          <a href="borrow.html" class="nav-link">Mượn & trả</a>
+          <a href="accounts.html" class="nav-link">Tài khoản & phân quyền</a>
+          <a href="reports.html" class="nav-link">Báo cáo thống kê</a>
+        </nav>
+        <div class="sidebar-footer">
+          <p>Phiên đăng nhập: <strong data-role-badge>Khách</strong></p>
+          <button class="btn btn-outline" type="button" data-logout>Đăng xuất</button>
+        </div>
+      </aside>
+
+      <main class="dashboard">
+        <header class="page-header">
+          <div>
+            <p class="eyebrow">Bảng điều khiển</p>
+            <h1>Chào mừng trở lại, quản trị viên</h1>
+            <p class="lede">
+              Theo dõi nhanh tình trạng thư viện, xử lý yêu cầu và vận hành toàn bộ hệ
+              thống chỉ trên một màn hình.
+            </p>
+          </div>
+          <div class="header-actions">
+            <button class="btn btn-primary">➕ Thêm sách nhanh</button>
+            <button class="btn btn-secondary">🔄 Đồng bộ dữ liệu</button>
+          </div>
+        </header>
+
+        <section class="stats-grid">
+          <article class="stat-card">
+            <p class="stat-label">Tổng số sách</p>
+            <p class="stat-value">8.240</p>
+            <p class="stat-meta">+120 bản trong 30 ngày</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Độc giả đang hoạt động</p>
+            <p class="stat-value">1.265</p>
+            <p class="stat-meta">+32 tài khoản mới</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Sách đang được mượn</p>
+            <p class="stat-value">542</p>
+            <p class="stat-meta">62 cuốn trễ hạn</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Yêu cầu xử lý</p>
+            <p class="stat-value">17</p>
+            <p class="stat-meta">5 phiếu trả, 12 báo lỗi</p>
+          </article>
+        </section>
+
+        <section class="panel quick-panel">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Điều hướng nhanh</p>
+              <h2>Từng nghiệp vụ riêng biệt</h2>
+              <p class="lede">
+                Các trang chức năng được tách riêng để bạn xử lý công việc sâu hơn mà vẫn giữ giao diện đồng bộ với cổng người dùng.
+              </p>
+            </div>
+          </div>
+          <div class="quick-link-grid">
+            <article class="card quick-card">
+              <p class="eyebrow">1. Quản lý sách</p>
+              <h3>Điều phối vòng đời sách</h3>
+              <p>Thêm mới, chỉnh sửa, lọc nâng cao, quản lý tồn kho và thể loại.</p>
+              <div class="quick-link-actions">
+                <a class="btn btn-primary" href="books.html">Mở trang sách</a>
+                <a class="btn btn-outline" href="books.html#categories">Quản lý thể loại</a>
+              </div>
+            </article>
+            <article class="card quick-card">
+              <p class="eyebrow">2. Độc giả</p>
+              <h3>Theo dõi hồ sơ học sinh</h3>
+              <p>Thêm mới, cập nhật thông tin, lọc tình trạng và xuất danh sách.</p>
+              <div class="quick-link-actions">
+                <a class="btn btn-primary" href="readers.html">Quản lý độc giả</a>
+                <a class="btn btn-outline" href="readers.html#filters">Bộ lọc</a>
+              </div>
+            </article>
+            <article class="card quick-card">
+              <p class="eyebrow">3. Mượn & trả</p>
+              <h3>Tạo phiếu và xử lý quá hạn</h3>
+              <p>Tạo phiếu mượn mới, nhắc trả, tính phí phạt và xem lịch sử.</p>
+              <div class="quick-link-actions">
+                <a class="btn btn-primary" href="borrow.html">Trang mượn trả</a>
+                <a class="btn btn-outline" href="borrow.html#history">Lịch sử</a>
+              </div>
+            </article>
+            <article class="card quick-card">
+              <p class="eyebrow">4. Tài khoản</p>
+              <h3>Bảo mật & phân quyền</h3>
+              <p>Tạo tài khoản, đổi mật khẩu, khóa/vô hiệu và gán quyền vai trò.</p>
+              <div class="quick-link-actions">
+                <a class="btn btn-primary" href="accounts.html">Trang tài khoản</a>
+                <a class="btn btn-outline" href="accounts.html#roles">Phân quyền</a>
+              </div>
+            </article>
+            <article class="card quick-card">
+              <p class="eyebrow">5. Báo cáo</p>
+              <h3>Số liệu & cảnh báo</h3>
+              <p>Thống kê tồn kho, độc giả, lượt mượn trả và danh sách cần bổ sung.</p>
+              <div class="quick-link-actions">
+                <a class="btn btn-primary" href="reports.html">Mở báo cáo</a>
+                <a class="btn btn-outline" href="reports.html#low-stock">Sách sắp hết</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Tốc độ xử lý</p>
+              <h2>Cảnh báo và việc ưu tiên trong ngày</h2>
+            </div>
+            <div class="panel-actions">
+              <a class="btn btn-outline" href="reports.html">Xem báo cáo đầy đủ</a>
+            </div>
+          </div>
+          <div class="panel-grid">
+            <article class="card">
+              <h3>⚠️ Cảnh báo nhanh</h3>
+              <ul class="warning-list">
+                <li>
+                  <div>
+                    <p>Sách quá hạn > 7 ngày</p>
+                    <small>12 phiếu cần xử lý (xem trong mượn & trả)</small>
+                  </div>
+                  <a class="btn btn-outline" href="borrow.html#overdue">Xử lý</a>
+                </li>
+                <li>
+                  <div>
+                    <p>Tựa sách dưới ngưỡng</p>
+                    <small>28 đầu sách còn &lt; 3 bản</small>
+                  </div>
+                  <a class="btn btn-outline" href="books.html#inventory">Bổ sung</a>
+                </li>
+                <li>
+                  <div>
+                    <p>Tài khoản bị khóa</p>
+                    <small>5 độc giả - cần liên hệ xác minh</small>
+                  </div>
+                  <a class="btn btn-outline" href="readers.html#records">Chi tiết</a>
+                </li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>📝 Việc ưu tiên hôm nay</h3>
+              <ul class="stats-list">
+                <li>
+                  <span>Kiểm tra phiếu trả BR-1055</span>
+                  <strong>Trễ 2 ngày</strong>
+                </li>
+                <li>
+                  <span>Hoàn tất nhập lô sách STEM</span>
+                  <strong>40 bản</strong>
+                </li>
+                <li>
+                  <span>Phê duyệt tài khoản thủ thư mới</span>
+                  <strong>ID #A-882</strong>
+                </li>
+                <li>
+                  <span>Gửi báo cáo tháng 5</span>
+                  <strong>Trước 17h</strong>
+                </li>
+              </ul>
+              <div class="form-actions">
+                <a class="btn btn-secondary" href="reports.html">Đánh dấu hoàn tất</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel table-card">
+          <header class="table-header">
+            <div>
+              <p class="eyebrow">Hoạt động gần nhất</p>
+              <h3>📄 Lịch sử mượn trả (top 5)</h3>
+            </div>
+            <div class="table-actions">
+              <a class="btn btn-outline" href="borrow.html#history">Xem tất cả</a>
+              <a class="btn btn-secondary" href="borrow.html#issue-ticket">➕ Phiếu mượn</a>
+            </div>
+          </header>
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Mã phiếu</th>
+                  <th>Độc giả</th>
+                  <th>Sách</th>
+                  <th>Ngày mượn</th>
+                  <th>Hạn trả</th>
+                  <th>Tình trạng</th>
+                  <th>Phạt</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>BR-1092</td>
+                  <td>Phạm Bảo Châu</td>
+                  <td>STEM Robotics cơ bản</td>
+                  <td>16/05</td>
+                  <td>30/05</td>
+                  <td><span class="pill pill-info">Đang mượn</span></td>
+                  <td>0</td>
+                </tr>
+                <tr>
+                  <td>BR-1090</td>
+                  <td>Nguyễn Minh Anh</td>
+                  <td>Nhà giả kim</td>
+                  <td>10/05</td>
+                  <td>24/05</td>
+                  <td><span class="pill pill-info">Đang mượn</span></td>
+                  <td>0</td>
+                </tr>
+                <tr>
+                  <td>BR-1055</td>
+                  <td>Trần Hữu Phúc</td>
+                  <td>Doraemon 5</td>
+                  <td>05/05</td>
+                  <td>25/05</td>
+                  <td><span class="pill pill-warning">Quá hạn</span></td>
+                  <td>25.000₫</td>
+                </tr>
+                <tr>
+                  <td>BR-1042</td>
+                  <td>Trần Gia Huy</td>
+                  <td>Harry Potter 4</td>
+                  <td>02/05</td>
+                  <td>16/05</td>
+                  <td><span class="pill pill-success">Đã trả</span></td>
+                  <td>0</td>
+                </tr>
+                <tr>
+                  <td>BR-1021</td>
+                  <td>Đỗ Khánh Vy</td>
+                  <td>Harry Potter 4</td>
+                  <td>01/05</td>
+                  <td>15/05</td>
+                  <td><span class="pill pill-success">Đã trả</span></td>
+                  <td>0</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <div>
+            <a href="Frontend/user-profile/index.html">Quay trở lại trang chủ</a>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

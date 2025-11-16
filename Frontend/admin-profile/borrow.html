@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mượn & trả sách - LibAdmin</title>
+    <link rel="stylesheet" href="../user-profile/css/style.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">
+            <img src="../user-profile/img/hc-vin-nong-nghip-vit-nam.jpg" alt="Học viện Nông nghiệp Việt Nam" width="48" height="48" />
+          </span>
+          <div>
+            <p class="brand-name">LibAdmin</p>
+            <p class="brand-subtitle">Quản trị viên</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <p class="nav-label">Điều hướng</p>
+          <a href="index.html" class="nav-link">Tổng quan</a>
+          <a href="books.html" class="nav-link">Quản lý sách</a>
+          <a href="readers.html" class="nav-link">Quản lý độc giả</a>
+          <a href="borrow.html" class="nav-link is-active">Mượn & trả</a>
+          <a href="accounts.html" class="nav-link">Tài khoản & phân quyền</a>
+          <a href="reports.html" class="nav-link">Báo cáo thống kê</a>
+        </nav>
+        <div class="sidebar-footer">
+          <p>Phiên đăng nhập: <strong data-role-badge>Khách</strong></p>
+          <button class="btn btn-outline" type="button" data-logout>Đăng xuất</button>
+        </div>
+      </aside>
+
+      <main class="dashboard">
+        <header class="page-header">
+          <div>
+            <p class="eyebrow">Mượn & trả sách</p>
+            <h1>Tạo phiếu, xử lý trả và tính phí phạt</h1>
+            <p class="lede">
+              Quy trình hóa việc tạo phiếu mượn, theo dõi tình trạng, gửi nhắc nhở và tính phạt để đảm bảo kho sách luôn được cập nhật.
+            </p>
+          </div>
+          <div class="header-actions">
+            <a class="btn btn-primary" href="#issue-ticket">➕ Phiếu mượn</a>
+            <a class="btn btn-secondary" href="#history">📄 Lịch sử</a>
+          </div>
+        </header>
+
+        <section class="stats-grid">
+          <article class="stat-card">
+            <p class="stat-label">Sách đang mượn</p>
+            <p class="stat-value">542</p>
+            <p class="stat-meta">+12 so với tuần trước</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Phiếu quá hạn</p>
+            <p class="stat-value">24</p>
+            <p class="stat-meta">12 phiếu đã xử lý</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Tiền phạt dự kiến</p>
+            <p class="stat-value">1.240.000₫</p>
+            <p class="stat-meta">Chờ thu 8 phiếu</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Phiếu mới hôm nay</p>
+            <p class="stat-value">18</p>
+            <p class="stat-meta">5 phiếu đã hoàn tất</p>
+          </article>
+        </section>
+
+        <section class="panel" id="issue-ticket">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Tạo phiếu mượn</p>
+              <h2>Chọn độc giả & sách</h2>
+            </div>
+          </div>
+          <div class="panel-grid">
+            <article class="card">
+              <h3>➕ Tạo phiếu mượn</h3>
+              <form class="form-grid" id="borrow-form" data-borrow-form novalidate>
+                <label>
+                  Độc giả
+                  <select name="userId" data-borrow-user required>
+                    <option value="">Chọn độc giả</option>
+                  </select>
+                </label>
+                <label>
+                  Sách
+                  <select name="bookId" data-borrow-book required>
+                    <option value="">Chọn sách có sẵn</option>
+                  </select>
+                </label>
+                <label>
+                  Ngày mượn
+                  <input type="date" name="borrowDate" required />
+                </label>
+                <label>
+                  Hạn trả dự kiến
+                  <input type="date" name="dueDate" required />
+                </label>
+                <div class="form-actions span-2">
+                  <button class="btn btn-outline" type="reset">Hủy</button>
+                  <button class="btn btn-primary" type="submit">Tạo phiếu</button>
+                </div>
+                <p class="form-feedback" data-borrow-feedback hidden></p>
+              </form>
+            </article>
+            <article class="card" id="returns">
+              <h3>🔁 Trả sách</h3>
+              <div class="return-list">
+                <div>
+                  <p><strong>R-2023-0145</strong> · Doraemon tập 5</p>
+                  <small>Hạn: 25/05 · Quá hạn 2 ngày</small>
+                </div>
+                <div>
+                  <button class="btn btn-secondary">Xử lý trả</button>
+                </div>
+              </div>
+            <article class="card" id="returns">
+              <h3>🔁 Trả sách</h3>
+              <div class="return-list" data-return-list>
+                <p class="text-muted">Chưa có phiếu cần trả.</p>
+              </div>
+              <p class="panel-feedback" data-return-feedback hidden></p>
+              <a class="btn btn-outline" href="#history">Xem tất cả</a>
+            </article>
+            <article class="card" id="overdue">
+              <h3>⏳ Theo dõi quá hạn & phạt</h3>
+              <ul class="stats-list">
+                <li><span>Số phiếu quá hạn</span><strong data-overdue-count>0</strong></li>
+                <li><span>Tổng tiền phạt dự kiến</span><strong data-overdue-fine>0₫</strong></li>
+                <li><span>Phiếu đã xử lý</span><strong data-overdue-resolved>0</strong></li>
+              </ul>
+              <form class="fine-form">
+                <label>
+                  Mức phạt mỗi ngày (₫)
+                  <input type="number" value="5000" min="0" data-fine-rate />
+                </label>
+                <label>
+                  Số ngày trễ
+                  <input type="number" value="3" min="0" data-fine-days />
+                </label>
+                <button class="btn btn-secondary" type="button" data-fine-submit>Tính tiền phạt</button>
+                <p class="panel-feedback" data-fine-result hidden></p>
+              </form>
+            </article>
+
+          <article class="card table-card span-2" id="history">
+            <header class="table-header">
+              <h3>📄 Lịch sử mượn trả</h3>
+              <div class="table-actions">
+                <input type="search" placeholder="Tìm độc giả hoặc sách" data-borrow-filter="search" />
+                <select data-borrow-filter="status">
+                  <option value="">Tất cả trạng thái</option>
+                  <option value="borrowed">Đang mượn</option>
+                  <option value="overdue">Quá hạn</option>
+                  <option value="returned">Đã trả</option>
+                </select>
+                <button class="btn btn-outline" type="button" data-borrow-export>Xuất file</button>
+              </div>
+            </header>
+            <p class="panel-feedback" data-borrow-table-feedback hidden></p>
+            <div class="table-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Mã phiếu</th>
+                    <th>Độc giả</th>
+                    <th>Sách</th>
+                    <th>Ngày mượn</th>
+                    <th>Hạn trả</th>
+                    <th>Tình trạng</th>
+                    <th>Hành động</th>
+                  </tr>
+                </thead>
+                <tbody id="borrow-table-body"></tbody>
+              </table>
+            </div>
+            <div class="table-pagination" id="borrow-pagination"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="js/borrow.js"></script>
+  </body>
+</html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tài khoản & phân quyền - LibAdmin</title>
+    <link rel="stylesheet" href="../user-profile/css/style.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">
+            <img src="../user-profile/img/hc-vin-nong-nghip-vit-nam.jpg" alt="Học viện Nông nghiệp Việt Nam" width="48" height="48" />
+          </span>
+          <div>
+            <p class="brand-name">LibAdmin</p>
+            <p class="brand-subtitle">Quản trị viên</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <p class="nav-label">Điều hướng</p>
+          <a href="index.html" class="nav-link">Tổng quan</a>
+          <a href="books.html" class="nav-link">Quản lý sách</a>
+          <a href="readers.html" class="nav-link">Quản lý độc giả</a>
+          <a href="borrow.html" class="nav-link">Mượn & trả</a>
+          <a href="accounts.html" class="nav-link is-active">Tài khoản & phân quyền</a>
+          <a href="reports.html" class="nav-link">Báo cáo thống kê</a>
+        </nav>
+        <div class="sidebar-footer">
+          <p>Phiên đăng nhập: <strong data-role-badge>Khách</strong></p>
+          <button class="btn btn-outline" type="button" data-logout>Đăng xuất</button>
+        </div>
+      </aside>
+
+      <main class="dashboard">
+        <header class="page-header">
+          <div>
+            <p class="eyebrow">Tài khoản & phân quyền</p>
+            <h1>Bảo mật hệ thống, phân vai trò rõ ràng</h1>
+            <p class="lede">
+              Dễ dàng tạo tài khoản mới, cập nhật mật khẩu, gán quyền truy cập và khóa/vô hiệu tài khoản khi cần thiết.
+            </p>
+          </div>
+          <div class="header-actions">
+            <button class="btn btn-primary">➕ Thêm tài khoản</button>
+            <button class="btn btn-secondary">👑 Cập nhật quyền</button>
+          </div>
+        </header>
+
+        <section class="stats-grid">
+          <article class="stat-card">
+            <p class="stat-label">Tài khoản Admin</p>
+            <p class="stat-value">4</p>
+            <p class="stat-meta">1 đang trực</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Thủ thư</p>
+            <p class="stat-value">12</p>
+            <p class="stat-meta">2 khóa tạm</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Giáo viên hỗ trợ</p>
+            <p class="stat-value">8</p>
+            <p class="stat-meta">3 chờ kích hoạt</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Lần đổi mật khẩu cuối</p>
+            <p class="stat-value">14/05</p>
+            <p class="stat-meta">Nhắc đổi định kỳ 90 ngày</p>
+          </article>
+        </section>
+
+        <section class="panel" id="account-create">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Quản trị tài khoản</p>
+              <h2>Thêm mới & cập nhật thông tin</h2>
+            </div>
+          </div>
+          <div class="panel-grid">
+            <article class="card">
+              <h3>➕ Tạo tài khoản</h3>
+              <form class="form-grid" id="account-form" data-account-form novalidate>
+                <label>
+                  Tên đăng nhập
+                  <input type="text" name="username" placeholder="thu-thu.trang" required />
+                </label>
+                <label>
+                  Mật khẩu tạm
+                  <input type="password" name="password" placeholder="••••••••" required />
+                </label>
+                <label>
+                  Vai trò
+                  <select name="role" required>
+                    <option value="admin">Admin</option>
+                    <option value="user">Thủ thư / Người dùng</option>
+                  </select>
+                </label>
+                <div class="form-actions span-2">
+                  <button class="btn btn-outline" type="reset">Hủy</button>
+                  <button class="btn btn-primary" type="submit">Tạo tài khoản</button>
+                </div>
+                <p class="form-feedback" data-account-feedback hidden></p>
+              </form>
+            </article>
+            <article class="card">
+              <h3>🔐 Kiểm tra đăng nhập</h3>
+              <form class="form-grid" data-login-test-form novalidate>
+                <label>
+                  Tên đăng nhập
+                  <input type="text" name="username" placeholder="thu-thu.trang" required />
+                </label>
+                <label>
+                  Mật khẩu
+                  <input type="password" name="password" placeholder="Mật khẩu" required />
+                </label>
+                <div class="form-actions span-2">
+                  <button class="btn btn-outline" type="reset">Hủy</button>
+                  <button class="btn btn-secondary" type="submit">Xác thực</button>
+                </div>
+                <p class="form-feedback" data-login-feedback hidden></p>
+              </form>
+            </article>
+          </div>
+
+          <div class="panel-grid" id="roles">
+            <article class="card">
+              <h3>👑 Phân quyền</h3>
+              <ul class="role-list">
+                <li>
+                  <div>
+                    <p>Admin</p>
+                    <small>Toàn quyền hệ thống</small>
+                  </div>
+                  <label class="switch">
+                    <input type="checkbox" checked />
+                    <span class="slider"></span>
+                  </label>
+                </li>
+                <li>
+                  <div>
+                    <p>Thủ thư</p>
+                    <small>Quản lý sách, độc giả, mượn trả</small>
+                  </div>
+                  <label class="switch">
+                    <input type="checkbox" checked />
+                    <span class="slider"></span>
+                  </label>
+                </li>
+                <li>
+                  <div>
+                    <p>Giáo viên hỗ trợ</p>
+                    <small>Đề xuất sách, phê duyệt phiếu</small>
+                  </div>
+                  <label class="switch">
+                    <input type="checkbox" />
+                    <span class="slider"></span>
+                  </label>
+                </li>
+              </ul>
+            </article>
+            <article class="card" id="danger-zone">
+              <h3>❌ Khóa / xóa tài khoản</h3>
+              <div class="account-warning">
+                <p>Chọn tài khoản và thực thi hành động cẩn trọng.</p>
+                <select data-account-select>
+                  <option value="">Chọn tài khoản</option>
+                </select>
+                <div class="form-actions">
+                  <button class="btn btn-outline" type="button" data-disable-account>Vô hiệu tạm</button>
+                  <button class="btn btn-danger" type="button" data-delete-account>Xóa tài khoản</button>
+                </div>
+                <p class="panel-feedback" data-account-danger-feedback hidden></p>
+              </div>
+            </article>
+          </div>
+
+          <article class="card table-card span-2" id="account-table">
+            <header class="table-header">
+              <h3>📋 Danh sách tài khoản</h3>
+              <div class="table-actions">
+                <input type="search" placeholder="Tìm tài khoản" data-account-filter="search" />
+                <select data-account-filter="role">
+                  <option value="">Tất cả vai trò</option>
+                  <option value="admin">Admin</option>
+                  <option value="user">Thủ thư / Người dùng</option>
+                </select>
+                <button class="btn btn-outline" type="button" data-account-export>Xuất file</button>
+              </div>
+            </header>
+            <p class="panel-feedback" data-account-table-feedback hidden></p>
+            <div class="table-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Tên</th>
+                    <th>Email</th>
+                    <th>Vai trò</th>
+                    <th>Phân quyền</th>
+                    <th>Tình trạng</th>
+                    <th>Hành động</th>
+                  </tr>
+                </thead>
+                <tbody id="account-table-body"></tbody>
+              </table>
+            </div>
+            <div class="table-pagination" id="account-pagination"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="js/accounts.js"></script>
+  </body>
+</html>

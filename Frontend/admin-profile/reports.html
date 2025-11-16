@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Báo cáo & thống kê - LibAdmin</title>
+    <link rel="stylesheet" href="../user-profile/css/style.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">📚</span>
+          <div>
+            <p class="brand-name">LibAdmin</p>
+            <p class="brand-subtitle">Quản trị viên</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <p class="nav-label">Điều hướng</p>
+          <a href="index.html" class="nav-link">Tổng quan</a>
+          <a href="books.html" class="nav-link">Quản lý sách</a>
+          <a href="readers.html" class="nav-link">Quản lý độc giả</a>
+          <a href="borrow.html" class="nav-link">Mượn & trả</a>
+          <a href="accounts.html" class="nav-link">Tài khoản & phân quyền</a>
+          <a href="reports.html" class="nav-link is-active">Báo cáo thống kê</a>
+        </nav>
+        <div class="sidebar-footer">
+          <p>Phiên đăng nhập an toàn</p>
+          <button class="btn btn-outline">Đăng xuất</button>
+        </div>
+      </aside>
+
+      <main class="dashboard">
+        <header class="page-header">
+          <div>
+            <p class="eyebrow">Báo cáo & thống kê</p>
+            <h1>Tổng quan dữ liệu và cảnh báo chủ động</h1>
+            <p class="lede">
+              Theo dõi hiệu suất kho sách, nhu cầu độc giả và cảnh báo bổ sung sách để luôn chủ động lên kế hoạch học kỳ.
+            </p>
+          </div>
+          <div class="header-actions">
+            <button class="btn btn-secondary">📥 Tải báo cáo PDF</button>
+            <button class="btn btn-primary">📊 Tạo bảng mới</button>
+          </div>
+        </header>
+
+        <section class="panel" id="overview">
+          <div class="panel-grid">
+            <article class="card">
+              <h3>📊 Thống kê sách</h3>
+              <ul class="stats-list">
+                <li><span>Số sách đang có</span><strong>8.240</strong></li>
+                <li><span>Sách mượn trong tháng</span><strong>1.120</strong></li>
+                <li><span>Tỷ lệ trả đúng hạn</span><strong>92%</strong></li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>🧍‍♂️ Thống kê độc giả</h3>
+              <ul class="stats-list">
+                <li><span>Độc giả hoạt động</span><strong>1.265</strong></li>
+                <li><span>Đăng ký mới</span><strong>132 (30 ngày)</strong></li>
+                <li><span>Độc giả bị khóa</span><strong>5</strong></li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>🕒 Lượt mượn trả</h3>
+              <div class="chart-placeholder">
+                <p>Biểu đồ lượt mượn trả theo ngày / tháng / năm</p>
+              </div>
+            </article>
+            <article class="card" id="top-books">
+              <h3>📈 Sách mượn nhiều nhất</h3>
+              <ol class="top-list">
+                <li>Harry Potter và chiếc cốc lửa</li>
+                <li>Nhà giả kim</li>
+                <li>Doraemon tập 5</li>
+                <li>Tuổi trẻ đáng giá bao nhiêu</li>
+                <li>Giải tích 12 nâng cao</li>
+              </ol>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel" id="low-stock">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Kho sách</p>
+              <h2>Sách sắp hết / cần bổ sung</h2>
+            </div>
+            <div class="panel-actions">
+              <button class="btn btn-outline">Xuất Excel</button>
+              <button class="btn btn-primary">Gửi đề xuất</button>
+            </div>
+          </div>
+          <div class="panel-grid">
+            <article class="card">
+              <h3>⚠️ Số lượng thấp</h3>
+              <ul class="warning-list">
+                <li>
+                  <div>
+                    <p>STEM Robotics cơ bản</p>
+                    <small>Còn 2 bản · đang mượn 1</small>
+                  </div>
+                  <button class="btn btn-outline">Đặt mua</button>
+                </li>
+                <li>
+                  <div>
+                    <p>Kỹ năng học tập</p>
+                    <small>Còn 3 bản · dự kiến nhu cầu cao</small>
+                  </div>
+                  <button class="btn btn-outline">Tăng số lượng</button>
+                </li>
+                <li>
+                  <div>
+                    <p>100 câu chuyện lịch sử VN</p>
+                    <small>Còn 1 bản · 4 độc giả chờ</small>
+                  </div>
+                  <button class="btn btn-outline">Gửi cảnh báo</button>
+                </li>
+              </ul>
+            </article>
+            <article class="card" id="expiring">
+              <h3>⚠️ Sách sắp hết hạn</h3>
+              <div class="chart-placeholder">
+                <p>Danh sách và tiến độ xử lý sách sắp hết hạn lưu hành.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
